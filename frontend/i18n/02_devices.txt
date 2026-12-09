@@ -1,356 +1,356 @@
 # ---- device list
-First-run setup || Pierwsze uruchomienie || Première configuration || Ersteinrichtung || Configuración inicial
-Device || Urządzenie || Appareil || Gerät || Dispositivo
-← Back to devices || ← Wróć do urządzeń || ← Retour aux appareils || ← Zurück zu den Geräten || ← Volver a los dispositivos
-Any status || Dowolny stan || Tous les statuts || Beliebiger Status || Cualquier estado
-All groups || Wszystkie grupy || Tous les groupes || Alle Gruppen || Todos los grupos
-All tags || Wszystkie tagi || Toutes les étiquettes || Alle Tags || Todas las etiquetas
-Sort by || Sortuj według || Trier par || Sortieren nach || Ordenar por
-Sort: last seen || Sortuj: ostatnio widziane || Tri : dernière activité || Sortierung: zuletzt gesehen || Orden: visto por última vez
-Sort: registered || Sortuj: data rejestracji || Tri : date d'enregistrement || Sortierung: registriert || Orden: registro
-Sort: name || Sortuj: nazwa || Tri : nom || Sortierung: Name || Orden: nombre
-Sort: RustDesk ID || Sortuj: ID RustDesk || Tri : ID RustDesk || Sortierung: RustDesk-ID || Orden: ID de RustDesk
-Search by id, hostname, alias, IP... || Szukaj wg ID, nazwy hosta, aliasu, IP... || Rechercher par ID, nom d'hôte, alias, IP... || Suche nach ID, Hostname, Alias, IP... || Buscar por ID, nombre de host, alias, IP...
-Saved views || Zapisane widoki || Vues enregistrées || Gespeicherte Ansichten || Vistas guardadas
-Delete view || Usuń widok || Supprimer la vue || Ansicht löschen || Eliminar vista
-Save these filters || Zapisz te filtry || Enregistrer ces filtres || Diese Filter speichern || Guardar estos filtros
-Name this view || Nazwij ten widok || Nommer cette vue || Diese Ansicht benennen || Ponga nombre a esta vista
-View name || Nazwa widoku || Nom de la vue || Name der Ansicht || Nombre de la vista
-Check only || Tylko sprawdź || Vérifier seulement || Nur prüfen || Solo comprobar
-Bulk action || Akcja zbiorcza || Action groupée || Sammelaktion || Acción masiva
-Bulk target || Cel akcji zbiorczej || Cible de l'action groupée || Ziel der Sammelaktion || Destino de la acción masiva
-Clear selection || Wyczyść zaznaczenie || Effacer la sélection || Auswahl aufheben || Borrar selección
-Select all devices on this page || Zaznacz wszystkie urządzenia na tej stronie || Sélectionner tous les appareils de cette page || Alle Geräte auf dieser Seite auswählen || Seleccionar todos los dispositivos de esta página
-Select this device || Zaznacz to urządzenie || Sélectionner cet appareil || Dieses Gerät auswählen || Seleccionar este dispositivo
-How the client's last heartbeat reached the API server || Jak ostatni sygnał życia klienta dotarł do serwera API || Comment le dernier signal du client a atteint le serveur API || Wie der letzte Heartbeat des Clients den API-Server erreicht hat || Cómo llegó al servidor API el último latido del cliente
-Connection || Połączenie || Connexion || Verbindung || Conexión
-RustDesk ID || ID RustDesk || ID RustDesk || RustDesk-ID || ID de RustDesk
-Hostname / Alias || Nazwa hosta / alias || Nom d'hôte / alias || Hostname / Alias || Nombre de host / alias
-Hostname || Nazwa hosta || Nom d'hôte || Hostname || Nombre de host
-Alias || Alias || Alias || Alias || Alias
-Platform || Platforma || Plateforme || Plattform || Plataforma
-CPU || Procesor || Processeur || Prozessor || Procesador
-Memory || Pamięć || Mémoire || Arbeitsspeicher || Memoria
-Registered || Zarejestrowano || Enregistré || Registriert || Registrado
-Last seen || Ostatnio widziane || Dernière activité || Zuletzt gesehen || Visto por última vez
-No devices found. || Nie znaleziono urządzeń. || Aucun appareil trouvé. || Keine Geräte gefunden. || No se encontraron dispositivos.
-Page {1} of {2} ({3} total) || Strona {1} z {2} (łącznie: {3}) || Page {1} sur {2} ({3} au total) || Seite {1} von {2} (insgesamt {3}) || Página {1} de {2} ({3} en total)
-{1} selected || Zaznaczono: {1} || {1} sélectionné(s) || {1} ausgewählt || {1} seleccionado(s)
-A different install is claiming this device || Inna instalacja podaje się za to urządzenie || Une autre installation revendique cet appareil || Eine andere Installation beansprucht dieses Gerät || Otra instalación reclama este dispositivo
-Silent for a long time; it returns to the list when it reports again || Od dawna nie odzywa się; wróci na listę, gdy znów się zgłosi || Silencieux depuis longtemps ; il revient dans la liste dès qu'il se manifeste || Meldet sich seit langem nicht; kehrt in die Liste zurück, sobald es sich wieder meldet || Sin actividad desde hace tiempo; vuelve a la lista cuando reporte de nuevo
-This RustDesk client is older than the minimum version || Ten klient RustDesk jest starszy niż wersja minimalna || Ce client RustDesk est plus ancien que la version minimale || Dieser RustDesk-Client ist älter als die Mindestversion || Este cliente de RustDesk es anterior a la versión mínima
-Reaches the API server over HTTPS || Łączy się z serwerem API przez HTTPS || Atteint le serveur API en HTTPS || Erreicht den API-Server über HTTPS || Llega al servidor API por HTTPS
-Reaches the API server over plain HTTP || Łączy się z serwerem API przez zwykły HTTP || Atteint le serveur API en HTTP simple || Erreicht den API-Server über unverschlüsseltes HTTP || Llega al servidor API por HTTP sin cifrar
-Connect with RustDesk || Połącz przez RustDesk || Se connecter avec RustDesk || Mit RustDesk verbinden || Conectar con RustDesk
-Client ID || ID klienta || ID du client || Client-ID || ID del cliente
-Connect || Połącz || Se connecter || Verbinden || Conectar
+First-run setup || Pierwsze uruchomienie || Première configuration || Ersteinrichtung || Configuración inicial || 首次运行设置
+Device || Urządzenie || Appareil || Gerät || Dispositivo || 设备
+← Back to devices || ← Wróć do urządzeń || ← Retour aux appareils || ← Zurück zu den Geräten || ← Volver a los dispositivos || ← 返回设备
+Any status || Dowolny stan || Tous les statuts || Beliebiger Status || Cualquier estado || 任何状态
+All groups || Wszystkie grupy || Tous les groupes || Alle Gruppen || Todos los grupos || 所有组
+All tags || Wszystkie tagi || Toutes les étiquettes || Alle Tags || Todas las etiquetas || 所有标签
+Sort by || Sortuj według || Trier par || Sortieren nach || Ordenar por || 排序方式
+Sort: last seen || Sortuj: ostatnio widziane || Tri : dernière activité || Sortierung: zuletzt gesehen || Orden: visto por última vez || 排序：最后出现
+Sort: registered || Sortuj: data rejestracji || Tri : date d'enregistrement || Sortierung: registriert || Orden: registro || 排序：已注册
+Sort: name || Sortuj: nazwa || Tri : nom || Sortierung: Name || Orden: nombre || 排序：名称
+Sort: RustDesk ID || Sortuj: ID RustDesk || Tri : ID RustDesk || Sortierung: RustDesk-ID || Orden: ID de RustDesk || 排序：RustDesk ID
+Search by id, hostname, alias, IP... || Szukaj wg ID, nazwy hosta, aliasu, IP... || Rechercher par ID, nom d'hôte, alias, IP... || Suche nach ID, Hostname, Alias, IP... || Buscar por ID, nombre de host, alias, IP... || 按 id、主机名、别名、IP 搜索...
+Saved views || Zapisane widoki || Vues enregistrées || Gespeicherte Ansichten || Vistas guardadas || 保存的视图
+Delete view || Usuń widok || Supprimer la vue || Ansicht löschen || Eliminar vista || 删除视图
+Save these filters || Zapisz te filtry || Enregistrer ces filtres || Diese Filter speichern || Guardar estos filtros || 保存这些过滤器
+Name this view || Nazwij ten widok || Nommer cette vue || Diese Ansicht benennen || Ponga nombre a esta vista || 将此视图命名为
+View name || Nazwa widoku || Nom de la vue || Name der Ansicht || Nombre de la vista || 视图名称
+Check only || Tylko sprawdź || Vérifier seulement || Nur prüfen || Solo comprobar || 仅检查
+Bulk action || Akcja zbiorcza || Action groupée || Sammelaktion || Acción masiva || 批量操作
+Bulk target || Cel akcji zbiorczej || Cible de l'action groupée || Ziel der Sammelaktion || Destino de la acción masiva || 批量目标
+Clear selection || Wyczyść zaznaczenie || Effacer la sélection || Auswahl aufheben || Borrar selección || 清除选择
+Select all devices on this page || Zaznacz wszystkie urządzenia na tej stronie || Sélectionner tous les appareils de cette page || Alle Geräte auf dieser Seite auswählen || Seleccionar todos los dispositivos de esta página || 选择此页面上的所有设备
+Select this device || Zaznacz to urządzenie || Sélectionner cet appareil || Dieses Gerät auswählen || Seleccionar este dispositivo || 选择此设备
+How the client's last heartbeat reached the API server || Jak ostatni sygnał życia klienta dotarł do serwera API || Comment le dernier signal du client a atteint le serveur API || Wie der letzte Heartbeat des Clients den API-Server erreicht hat || Cómo llegó al servidor API el último latido del cliente || 客户端的最后一次心跳如何到达API服务器
+Connection || Połączenie || Connexion || Verbindung || Conexión || 连接
+RustDesk ID || ID RustDesk || ID RustDesk || RustDesk-ID || ID de RustDesk || RustDesk ID
+Hostname / Alias || Nazwa hosta / alias || Nom d'hôte / alias || Hostname / Alias || Nombre de host / alias || 主机名/别名
+Hostname || Nazwa hosta || Nom d'hôte || Hostname || Nombre de host || 主机名
+Alias || Alias || Alias || Alias || Alias || 别名
+Platform || Platforma || Plateforme || Plattform || Plataforma || 平台
+CPU || Procesor || Processeur || Prozessor || Procesador || CPU
+Memory || Pamięć || Mémoire || Arbeitsspeicher || Memoria || 内存
+Registered || Zarejestrowano || Enregistré || Registriert || Registrado || 已注册
+Last seen || Ostatnio widziane || Dernière activité || Zuletzt gesehen || Visto por última vez || 上次查看
+No devices found. || Nie znaleziono urządzeń. || Aucun appareil trouvé. || Keine Geräte gefunden. || No se encontraron dispositivos. || 未找到设备。
+Page {1} of {2} ({3} total) || Strona {1} z {2} (łącznie: {3}) || Page {1} sur {2} ({3} au total) || Seite {1} von {2} (insgesamt {3}) || Página {1} de {2} ({3} en total) || {2} 的页面 {1}（共 {3}）
+{1} selected || Zaznaczono: {1} || {1} sélectionné(s) || {1} ausgewählt || {1} seleccionado(s) || {1} 选择了
+A different install is claiming this device || Inna instalacja podaje się za to urządzenie || Une autre installation revendique cet appareil || Eine andere Installation beansprucht dieses Gerät || Otra instalación reclama este dispositivo || A 不同的安装正在声明此设备
+Silent for a long time; it returns to the list when it reports again || Od dawna nie odzywa się; wróci na listę, gdy znów się zgłosi || Silencieux depuis longtemps ; il revient dans la liste dès qu'il se manifeste || Meldet sich seit langem nicht; kehrt in die Liste zurück, sobald es sich wieder meldet || Sin actividad desde hace tiempo; vuelve a la lista cuando reporte de nuevo || 长时间静默；当它再次报告时，它返回到列表
+This RustDesk client is older than the minimum version || Ten klient RustDesk jest starszy niż wersja minimalna || Ce client RustDesk est plus ancien que la version minimale || Dieser RustDesk-Client ist älter als die Mindestversion || Este cliente de RustDesk es anterior a la versión mínima || This RustDesk 客户端比最低版本旧
+Reaches the API server over HTTPS || Łączy się z serwerem API przez HTTPS || Atteint le serveur API en HTTPS || Erreicht den API-Server über HTTPS || Llega al servidor API por HTTPS || 通过 HTTPS
+Reaches the API server over plain HTTP || Łączy się z serwerem API przez zwykły HTTP || Atteint le serveur API en HTTP simple || Erreicht den API-Server über unverschlüsseltes HTTP || Llega al servidor API por HTTP sin cifrar || 到达 API 服务器通过普通 HTTP
+Connect with RustDesk || Połącz przez RustDesk || Se connecter avec RustDesk || Mit RustDesk verbinden || Conectar con RustDesk || Connect 与 RustDesk
+Client ID || ID klienta || ID du client || Client-ID || ID del cliente || Client ID
+Connect || Połącz || Se connecter || Verbinden || Conectar || Connect 到达 API 服务器
 
 # ---- bulk actions
-Add tag... || Dodaj tag... || Ajouter une étiquette... || Tag hinzufügen... || Añadir etiqueta...
-Remove tag... || Usuń tag... || Retirer une étiquette... || Tag entfernen... || Quitar etiqueta...
-Move to group... || Przenieś do grupy... || Déplacer vers un groupe... || In Gruppe verschieben... || Mover a un grupo...
-(no group) || (bez grupy) || (aucun groupe) || (keine Gruppe) || (sin grupo)
-Set owner... || Ustaw właściciela... || Définir le propriétaire... || Besitzer festlegen... || Asignar propietario...
-(no owner) || (bez właściciela) || (aucun propriétaire) || (kein Besitzer) || (sin propietario)
-Set strategy... || Ustaw strategię... || Définir la stratégie... || Strategie festlegen... || Asignar estrategia...
-(no strategy) || (bez strategii) || (aucune stratégie) || (keine Strategie) || (sin estrategia)
-Notify when offline || Powiadamiaj o braku łączności || Notifier en cas de déconnexion || Bei Offline benachrichtigen || Avisar cuando esté sin conexión
-Stop offline notifications || Przestań powiadamiać o braku łączności || Arrêter les notifications de déconnexion || Offline-Benachrichtigungen beenden || Dejar de avisar de la falta de conexión
-Restore from archive || Przywróć z archiwum || Restaurer depuis l'archive || Aus dem Archiv wiederherstellen || Restaurar del archivo
-Choose... || Wybierz... || Choisir... || Auswählen... || Elegir...
-Choose what to apply. || Wybierz, co zastosować. || Choisissez ce qu'il faut appliquer. || Wählen Sie, was angewendet werden soll. || Elija qué aplicar.
-Delete {1} device(s)? This cannot be undone. || Usunąć urządzenia ({1})? Tej operacji nie można cofnąć. || Supprimer {1} appareil(s) ? Cette action est irréversible. || {1} Gerät(e) löschen? Das kann nicht rückgängig gemacht werden. || ¿Eliminar {1} dispositivo(s)? Esta acción no se puede deshacer.
-Updated {1} device(s) || Zaktualizowano urządzenia: {1} || {1} appareil(s) mis à jour || {1} Gerät(e) aktualisiert || {1} dispositivo(s) actualizado(s)
-, skipped {1} you cannot change. || , pominięto {1}, których nie możesz zmienić. || , {1} ignoré(s) car vous ne pouvez pas les modifier. || , {1} übersprungen, die Sie nicht ändern dürfen. || , se omitieron {1} que no puede modificar.
-Give the view a name. || Nadaj widokowi nazwę. || Donnez un nom à la vue. || Geben Sie der Ansicht einen Namen. || Ponga un nombre a la vista.
-View saved. || Widok zapisany. || Vue enregistrée. || Ansicht gespeichert. || Vista guardada.
-Delete this saved view? || Usunąć ten zapisany widok? || Supprimer cette vue enregistrée ? || Diese gespeicherte Ansicht löschen? || ¿Eliminar esta vista guardada?
-View deleted. || Widok usunięty. || Vue supprimée. || Ansicht gelöscht. || Vista eliminada.
-{1} to create || do utworzenia: {1} || {1} à créer || {1} zu erstellen || {1} por crear
-{1} to update || do zaktualizowania: {1} || {1} à mettre à jour || {1} zu aktualisieren || {1} por actualizar
-{1} new tag(s) || nowe tagi: {1} || {1} nouvelle(s) étiquette(s) || {1} neue(s) Tag(s) || {1} etiqueta(s) nueva(s)
-Row {1}: {2} || Wiersz {1}: {2} || Ligne {1} : {2} || Zeile {1}: {2} || Fila {1}: {2}
-Nothing was imported. Fix these rows first: || Nic nie zaimportowano. Najpierw popraw te wiersze: || Rien n'a été importé. Corrigez d'abord ces lignes : || Es wurde nichts importiert. Korrigieren Sie zuerst diese Zeilen: || No se importó nada. Corrija primero estas filas:
-Imported || Zaimportowano || Importé || Importiert || Importado
-This would be || To by było || Cela donnerait || Das wäre || Esto sería
-Choose a file first. || Najpierw wybierz plik. || Choisissez d'abord un fichier. || Wählen Sie zuerst eine Datei. || Elija primero un archivo.
-Import finished. || Import zakończony. || Import terminé. || Import abgeschlossen. || Importación terminada.
-@devices.import || Plik CSV z wierszem nagłówkowym (lub lista JSON) z dowolnymi z tych kolumn: <code>rustdesk_id</code> (wymagana), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (nazwa użytkownika), <code>group</code> (nazwa istniejącej grupy) i <code>tags</code> (oddzielone znakiem <code>;</code>, tworzone w razie potrzeby). Pusta komórka pozostawia to pole bez zmian. Jeśli którykolwiek wiersz ma błąd, nic nie zostanie zaimportowane. || Un fichier CSV avec une ligne d'en-tête (ou une liste JSON) utilisant certaines de ces colonnes : <code>rustdesk_id</code> (obligatoire), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (un nom d'utilisateur), <code>group</code> (le nom d'un groupe existant) et <code>tags</code> (séparées par <code>;</code>, créées si elles manquent). Une cellule vide laisse le champ inchangé. Si une ligne pose problème, rien n'est importé. || Eine CSV-Datei mit Kopfzeile (oder eine JSON-Liste) mit beliebigen dieser Spalten: <code>rustdesk_id</code> (erforderlich), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (ein Benutzername), <code>group</code> (der Name einer vorhandenen Gruppe) und <code>tags</code> (getrennt durch <code>;</code>, werden bei Bedarf angelegt). Eine leere Zelle lässt das Feld unverändert. Hat eine Zeile ein Problem, wird nichts importiert. || Un archivo CSV con fila de encabezado (o una lista JSON) con cualquiera de estas columnas: <code>rustdesk_id</code> (obligatoria), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (un nombre de usuario), <code>group</code> (el nombre de un grupo existente) y <code>tags</code> (separadas por <code>;</code>, se crean si faltan). Una celda vacía deja el campo como está. Si alguna fila tiene un problema, no se importa nada.
+Add tag... || Dodaj tag... || Ajouter une étiquette... || Tag hinzufügen... || Añadir etiqueta... || 添加标签...
+Remove tag... || Usuń tag... || Retirer une étiquette... || Tag entfernen... || Quitar etiqueta... || 删除标签...
+Move to group... || Przenieś do grupy... || Déplacer vers un groupe... || In Gruppe verschieben... || Mover a un grupo... || 移动到组...
+(no group) || (bez grupy) || (aucun groupe) || (keine Gruppe) || (sin grupo) || （无组）
+Set owner... || Ustaw właściciela... || Définir le propriétaire... || Besitzer festlegen... || Asignar propietario... || 设置所有者...
+(no owner) || (bez właściciela) || (aucun propriétaire) || (kein Besitzer) || (sin propietario) || (无所有者)
+Set strategy... || Ustaw strategię... || Définir la stratégie... || Strategie festlegen... || Asignar estrategia... || 设置策略...
+(no strategy) || (bez strategii) || (aucune stratégie) || (keine Strategie) || (sin estrategia) || (无策略)
+Notify when offline || Powiadamiaj o braku łączności || Notifier en cas de déconnexion || Bei Offline benachrichtigen || Avisar cuando esté sin conexión || 离线时通知
+Stop offline notifications || Przestań powiadamiać o braku łączności || Arrêter les notifications de déconnexion || Offline-Benachrichtigungen beenden || Dejar de avisar de la falta de conexión || 停止离线通知
+Restore from archive || Przywróć z archiwum || Restaurer depuis l'archive || Aus dem Archiv wiederherstellen || Restaurar del archivo || 从存档恢复
+Choose... || Wybierz... || Choisir... || Auswählen... || Elegir... || 选择...
+Choose what to apply. || Wybierz, co zastosować. || Choisissez ce qu'il faut appliquer. || Wählen Sie, was angewendet werden soll. || Elija qué aplicar. || 选择要应用的内容。
+Delete {1} device(s)? This cannot be undone. || Usunąć urządzenia ({1})? Tej operacji nie można cofnąć. || Supprimer {1} appareil(s) ? Cette action est irréversible. || {1} Gerät(e) löschen? Das kann nicht rückgängig gemacht werden. || ¿Eliminar {1} dispositivo(s)? Esta acción no se puede deshacer. || 删除 {1} 设备吗？此操作无法撤消。
+Updated {1} device(s) || Zaktualizowano urządzenia: {1} || {1} appareil(s) mis à jour || {1} Gerät(e) aktualisiert || {1} dispositivo(s) actualizado(s) || 更新了 {1} 设备
+, skipped {1} you cannot change. || , pominięto {1}, których nie możesz zmienić. || , {1} ignoré(s) car vous ne pouvez pas les modifier. || , {1} übersprungen, die Sie nicht ändern dürfen. || , se omitieron {1} que no puede modificar. || ，跳过 {1} 您无法更改。
+Give the view a name. || Nadaj widokowi nazwę. || Donnez un nom à la vue. || Geben Sie der Ansicht einen Namen. || Ponga un nombre a la vista. || 给视图命名。
+View saved. || Widok zapisany. || Vue enregistrée. || Ansicht gespeichert. || Vista guardada. || 视图已保存。
+Delete this saved view? || Usunąć ten zapisany widok? || Supprimer cette vue enregistrée ? || Diese gespeicherte Ansicht löschen? || ¿Eliminar esta vista guardada? || 删除此已保存视图？
+View deleted. || Widok usunięty. || Vue supprimée. || Ansicht gelöscht. || Vista eliminada. || 视图已删除。
+{1} to create || do utworzenia: {1} || {1} à créer || {1} zu erstellen || {1} por crear || {1} 创建
+{1} to update || do zaktualizowania: {1} || {1} à mettre à jour || {1} zu aktualisieren || {1} por actualizar || {1} 更新
+{1} new tag(s) || nowe tagi: {1} || {1} nouvelle(s) étiquette(s) || {1} neue(s) Tag(s) || {1} etiqueta(s) nueva(s) || {1} 新标签
+Row {1}: {2} || Wiersz {1}: {2} || Ligne {1} : {2} || Zeile {1}: {2} || Fila {1}: {2} || Row {1}：{2}
+Nothing was imported. Fix these rows first: || Nic nie zaimportowano. Najpierw popraw te wiersze: || Rien n'a été importé. Corrigez d'abord ces lignes : || Es wurde nichts importiert. Korrigieren Sie zuerst diese Zeilen: || No se importó nada. Corrija primero estas filas: || 未导入任何内容。首先修复这些行：
+Imported || Zaimportowano || Importé || Importiert || Importado || 导入
+This would be || To by było || Cela donnerait || Das wäre || Esto sería || ，这就是
+Choose a file first. || Najpierw wybierz plik. || Choisissez d'abord un fichier. || Wählen Sie zuerst eine Datei. || Elija primero un archivo. || ，先选择一个文件。
+Import finished. || Import zakończony. || Import terminé. || Import abgeschlossen. || Importación terminada. || 导入完成。
+@devices.import || Plik CSV z wierszem nagłówkowym (lub lista JSON) z dowolnymi z tych kolumn: <code>rustdesk_id</code> (wymagana), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (nazwa użytkownika), <code>group</code> (nazwa istniejącej grupy) i <code>tags</code> (oddzielone znakiem <code>;</code>, tworzone w razie potrzeby). Pusta komórka pozostawia to pole bez zmian. Jeśli którykolwiek wiersz ma błąd, nic nie zostanie zaimportowane. || Un fichier CSV avec une ligne d'en-tête (ou une liste JSON) utilisant certaines de ces colonnes : <code>rustdesk_id</code> (obligatoire), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (un nom d'utilisateur), <code>group</code> (le nom d'un groupe existant) et <code>tags</code> (séparées par <code>;</code>, créées si elles manquent). Une cellule vide laisse le champ inchangé. Si une ligne pose problème, rien n'est importé. || Eine CSV-Datei mit Kopfzeile (oder eine JSON-Liste) mit beliebigen dieser Spalten: <code>rustdesk_id</code> (erforderlich), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (ein Benutzername), <code>group</code> (der Name einer vorhandenen Gruppe) und <code>tags</code> (getrennt durch <code>;</code>, werden bei Bedarf angelegt). Eine leere Zelle lässt das Feld unverändert. Hat eine Zeile ein Problem, wird nichts importiert. || Un archivo CSV con fila de encabezado (o una lista JSON) con cualquiera de estas columnas: <code>rustdesk_id</code> (obligatoria), <code>alias</code>, <code>name</code>, <code>note</code>, <code>owner</code> (un nombre de usuario), <code>group</code> (el nombre de un grupo existente) y <code>tags</code> (separadas por <code>;</code>, se crean si faltan). Una celda vacía deja el campo como está. Si alguna fila tiene un problema, no se importa nada. || @@devices.import
 
 # ---- device page
-No group || Bez grupy || Aucun groupe || Keine Gruppe || Sin grupo
-None (use the group's, else the default) || Brak (użyj strategii grupy, a w razie jej braku domyślnej) || Aucune (celle du groupe, sinon celle par défaut) || Keine (die der Gruppe, sonst die Standardstrategie) || Ninguna (usar la del grupo o, si no, la predeterminada)
-Applies: {1} || Obowiązuje: {1} || Appliquée : {1} || Gilt: {1} || Se aplica: {1}
-OS version || Wersja systemu || Version de l'OS || Betriebssystemversion || Versión del SO
-Client version || Wersja klienta || Version du client || Client-Version || Versión del cliente
-Older than the minimum client version || Starszy niż minimalna wersja klienta || Plus ancien que la version minimale du client || Älter als die Mindestversion des Clients || Anterior a la versión mínima del cliente
-IP address || Adres IP || Adresse IP || IP-Adresse || Dirección IP
-API connection || Połączenie z API || Connexion à l'API || API-Verbindung || Conexión con la API
-Offline alerts || Alerty o braku łączności || Alertes de déconnexion || Offline-Warnungen || Alertas de desconexión
-Sends a notification (see Settings) when this device stops reporting || Wysyła powiadomienie (zob. Ustawienia), gdy to urządzenie przestanie się zgłaszać || Envoie une notification (voir Paramètres) quand cet appareil ne se manifeste plus || Sendet eine Benachrichtigung (siehe Einstellungen), wenn sich dieses Gerät nicht mehr meldet || Envía una notificación (vea Ajustes) cuando este dispositivo deje de reportar
-Notify me when this device goes offline || Powiadom mnie, gdy to urządzenie straci łączność || Me notifier quand cet appareil passe hors ligne || Mich benachrichtigen, wenn dieses Gerät offline geht || Avisarme cuando este dispositivo se quede sin conexión
-Restore to the list || Przywróć na listę || Remettre dans la liste || In die Liste zurückholen || Volver a la lista
-Hide it from the default device list; it returns when it reports again || Ukrywa je na domyślnej liście urządzeń; wróci, gdy znów się zgłosi || Le masque de la liste par défaut ; il revient quand il se manifeste de nouveau || Blendet es in der Standardliste aus; es kehrt zurück, sobald es sich wieder meldet || Lo oculta de la lista predeterminada; vuelve cuando reporte de nuevo
-No tags exist yet - create one on the Tags page. || Nie ma jeszcze tagów - utwórz je na stronie Tagi. || Aucune étiquette pour l'instant - créez-en sur la page Étiquettes. || Es gibt noch keine Tags - legen Sie auf der Seite Tags eines an. || Aún no hay etiquetas: cree una en la página Etiquetas.
-Delete device || Usuń urządzenie || Supprimer l'appareil || Gerät löschen || Eliminar dispositivo
-Delete this device? This cannot be undone. || Usunąć to urządzenie? Tej operacji nie można cofnąć. || Supprimer cet appareil ? Cette action est irréversible. || Dieses Gerät löschen? Das kann nicht rückgängig gemacht werden. || ¿Eliminar este dispositivo? Esta acción no se puede deshacer.
-The new install was accepted. || Nowa instalacja została zaakceptowana. || La nouvelle installation a été acceptée. || Die neue Installation wurde akzeptiert. || Se aceptó la instalación nueva.
-The new install was rejected. || Nowa instalacja została odrzucona. || La nouvelle installation a été rejetée. || Die neue Installation wurde abgelehnt. || Se rechazó la instalación nueva.
-You will be notified when this device goes offline. || Otrzymasz powiadomienie, gdy to urządzenie straci łączność. || Vous serez notifié quand cet appareil passera hors ligne. || Sie werden benachrichtigt, wenn dieses Gerät offline geht. || Se le avisará cuando este dispositivo se quede sin conexión.
-Offline notifications are off for this device. || Powiadomienia o braku łączności są wyłączone dla tego urządzenia. || Les notifications de déconnexion sont désactivées pour cet appareil. || Offline-Benachrichtigungen sind für dieses Gerät ausgeschaltet. || Las notificaciones de desconexión están desactivadas para este dispositivo.
-The device is back in the list. || Urządzenie wróciło na listę. || L'appareil est de retour dans la liste. || Das Gerät ist wieder in der Liste. || El dispositivo volvió a la lista.
-The device was archived. || Urządzenie zostało zarchiwizowane. || L'appareil a été archivé. || Das Gerät wurde archiviert. || El dispositivo se archivó.
-Accept the new install? Only do this if you reinstalled or replaced this machine. || Zaakceptować nową instalację? Zrób to tylko, jeśli ten komputer został przeinstalowany lub wymieniony. || Accepter la nouvelle installation ? Ne le faites que si vous avez réinstallé ou remplacé cette machine. || Neue Installation akzeptieren? Tun Sie das nur, wenn Sie diesen Rechner neu installiert oder ersetzt haben. || ¿Aceptar la instalación nueva? Hágalo solo si reinstaló o reemplazó este equipo.
-A different install is claiming this device. || Inna instalacja podaje się za to urządzenie. || Une autre installation revendique cet appareil. || Eine andere Installation beansprucht dieses Gerät. || Otra instalación reclama este dispositivo.
-Accept the new install || Zaakceptuj nową instalację || Accepter la nouvelle installation || Neue Installation akzeptieren || Aceptar la instalación nueva
-Reject || Odrzuć || Rejeter || Ablehnen || Rechazar
-Something{1}{2} sent this device's ID with a different identity than the one on record. Until it is accepted, its heartbeats are ignored and none of its details are used. Accept it if you reinstalled or replaced this machine; reject it if you did not. || Coś{1}{2} wysłało ID tego urządzenia z inną tożsamością niż zapisana. Dopóki nie zostanie zaakceptowane, jego sygnały życia są ignorowane, a żadne jego dane nie są używane. Zaakceptuj, jeśli ten komputer został przeinstalowany lub wymieniony; w przeciwnym razie odrzuć. || Quelque chose{1}{2} a envoyé l'ID de cet appareil avec une identité différente de celle enregistrée. Tant qu'elle n'est pas acceptée, ses signaux sont ignorés et aucun de ses détails n'est utilisé. Acceptez si vous avez réinstallé ou remplacé cette machine ; rejetez sinon. || Etwas{1}{2} hat die ID dieses Geräts mit einer anderen Identität gesendet als der gespeicherten. Bis sie akzeptiert wird, werden seine Heartbeats ignoriert und keine seiner Angaben verwendet. Akzeptieren Sie es, wenn Sie diesen Rechner neu installiert oder ersetzt haben; sonst lehnen Sie es ab. || Algo{1}{2} envió el ID de este dispositivo con una identidad distinta a la registrada. Hasta que se acepte, se ignoran sus latidos y no se usa ninguno de sus datos. Acéptelo si reinstaló o reemplazó este equipo; recházelo si no.
+No group || Bez grupy || Aucun groupe || Keine Gruppe || Sin grupo || 无组
+None (use the group's, else the default) || Brak (użyj strategii grupy, a w razie jej braku domyślnej) || Aucune (celle du groupe, sinon celle par défaut) || Keine (die der Gruppe, sonst die Standardstrategie) || Ninguna (usar la del grupo o, si no, la predeterminada) || 无（使用组的，否则默认）
+Applies: {1} || Obowiązuje: {1} || Appliquée : {1} || Gilt: {1} || Se aplica: {1} || 适用：{1}
+OS version || Wersja systemu || Version de l'OS || Betriebssystemversion || Versión del SO || OS版本
+Client version || Wersja klienta || Version du client || Client-Version || Versión del cliente || 客户端版本
+Older than the minimum client version || Starszy niż minimalna wersja klienta || Plus ancien que la version minimale du client || Älter als die Mindestversion des Clients || Anterior a la versión mínima del cliente || 早于最低客户端版本
+IP address || Adres IP || Adresse IP || IP-Adresse || Dirección IP || IP 地址
+API connection || Połączenie z API || Connexion à l'API || API-Verbindung || Conexión con la API || API 连接
+Offline alerts || Alerty o braku łączności || Alertes de déconnexion || Offline-Warnungen || Alertas de desconexión || 离线警报
+Sends a notification (see Settings) when this device stops reporting || Wysyła powiadomienie (zob. Ustawienia), gdy to urządzenie przestanie się zgłaszać || Envoie une notification (voir Paramètres) quand cet appareil ne se manifeste plus || Sendet eine Benachrichtigung (siehe Einstellungen), wenn sich dieses Gerät nicht mehr meldet || Envía una notificación (vea Ajustes) cuando este dispositivo deje de reportar || 当此设备停止报告时发送通知（请参阅设置）
+Notify me when this device goes offline || Powiadom mnie, gdy to urządzenie straci łączność || Me notifier quand cet appareil passe hors ligne || Mich benachrichtigen, wenn dieses Gerät offline geht || Avisarme cuando este dispositivo se quede sin conexión || 当此设备离线时通知我
+Restore to the list || Przywróć na listę || Remettre dans la liste || In die Liste zurückholen || Volver a la lista || 恢复到列表
+Hide it from the default device list; it returns when it reports again || Ukrywa je na domyślnej liście urządzeń; wróci, gdy znów się zgłosi || Le masque de la liste par défaut ; il revient quand il se manifeste de nouveau || Blendet es in der Standardliste aus; es kehrt zurück, sobald es sich wieder meldet || Lo oculta de la lista predeterminada; vuelve cuando reporte de nuevo || 将其从默认设备列表中隐藏；当它再次报告时返回
+No tags exist yet - create one on the Tags page. || Nie ma jeszcze tagów - utwórz je na stronie Tagi. || Aucune étiquette pour l'instant - créez-en sur la page Étiquettes. || Es gibt noch keine Tags - legen Sie auf der Seite Tags eines an. || Aún no hay etiquetas: cree una en la página Etiquetas. || 尚不存在标签 - 在标签页面上创建一个。
+Delete device || Usuń urządzenie || Supprimer l'appareil || Gerät löschen || Eliminar dispositivo || 删除设备
+Delete this device? This cannot be undone. || Usunąć to urządzenie? Tej operacji nie można cofnąć. || Supprimer cet appareil ? Cette action est irréversible. || Dieses Gerät löschen? Das kann nicht rückgängig gemacht werden. || ¿Eliminar este dispositivo? Esta acción no se puede deshacer. || 删除该设备？此操作无法撤消。
+The new install was accepted. || Nowa instalacja została zaakceptowana. || La nouvelle installation a été acceptée. || Die neue Installation wurde akzeptiert. || Se aceptó la instalación nueva. || 新安装已接受。
+The new install was rejected. || Nowa instalacja została odrzucona. || La nouvelle installation a été rejetée. || Die neue Installation wurde abgelehnt. || Se rechazó la instalación nueva. || 新安装已拒绝。
+You will be notified when this device goes offline. || Otrzymasz powiadomienie, gdy to urządzenie straci łączność. || Vous serez notifié quand cet appareil passera hors ligne. || Sie werden benachrichtigt, wenn dieses Gerät offline geht. || Se le avisará cuando este dispositivo se quede sin conexión. || 此设备离线时您将收到通知。
+Offline notifications are off for this device. || Powiadomienia o braku łączności są wyłączone dla tego urządzenia. || Les notifications de déconnexion sont désactivées pour cet appareil. || Offline-Benachrichtigungen sind für dieses Gerät ausgeschaltet. || Las notificaciones de desconexión están desactivadas para este dispositivo. || 此设备的离线通知已关闭。
+The device is back in the list. || Urządzenie wróciło na listę. || L'appareil est de retour dans la liste. || Das Gerät ist wieder in der Liste. || El dispositivo volvió a la lista. || 该设备已重新出现在列表中。
+The device was archived. || Urządzenie zostało zarchiwizowane. || L'appareil a été archivé. || Das Gerät wurde archiviert. || El dispositivo se archivó. || 该设备已存档。
+Accept the new install? Only do this if you reinstalled or replaced this machine. || Zaakceptować nową instalację? Zrób to tylko, jeśli ten komputer został przeinstalowany lub wymieniony. || Accepter la nouvelle installation ? Ne le faites que si vous avez réinstallé ou remplacé cette machine. || Neue Installation akzeptieren? Tun Sie das nur, wenn Sie diesen Rechner neu installiert oder ersetzt haben. || ¿Aceptar la instalación nueva? Hágalo solo si reinstaló o reemplazó este equipo. || 接受新安装吗？仅当您重新安装或更换此计算机时才执行此操作。
+A different install is claiming this device. || Inna instalacja podaje się za to urządzenie. || Une autre installation revendique cet appareil. || Eine andere Installation beansprucht dieses Gerät. || Otra instalación reclama este dispositivo. || A 不同的安装正在声明此设备。
+Accept the new install || Zaakceptuj nową instalację || Accepter la nouvelle installation || Neue Installation akzeptieren || Aceptar la instalación nueva || 接受新安装
+Reject || Odrzuć || Rejeter || Ablehnen || Rechazar || Reject
+Something{1}{2} sent this device's ID with a different identity than the one on record. Until it is accepted, its heartbeats are ignored and none of its details are used. Accept it if you reinstalled or replaced this machine; reject it if you did not. || Coś{1}{2} wysłało ID tego urządzenia z inną tożsamością niż zapisana. Dopóki nie zostanie zaakceptowane, jego sygnały życia są ignorowane, a żadne jego dane nie są używane. Zaakceptuj, jeśli ten komputer został przeinstalowany lub wymieniony; w przeciwnym razie odrzuć. || Quelque chose{1}{2} a envoyé l'ID de cet appareil avec une identité différente de celle enregistrée. Tant qu'elle n'est pas acceptée, ses signaux sont ignorés et aucun de ses détails n'est utilisé. Acceptez si vous avez réinstallé ou remplacé cette machine ; rejetez sinon. || Etwas{1}{2} hat die ID dieses Geräts mit einer anderen Identität gesendet als der gespeicherten. Bis sie akzeptiert wird, werden seine Heartbeats ignoriert und keine seiner Angaben verwendet. Akzeptieren Sie es, wenn Sie diesen Rechner neu installiert oder ersetzt haben; sonst lehnen Sie es ab. || Algo{1}{2} envió el ID de este dispositivo con una identidad distinta a la registrada. Hasta que se acepte, se ignoran sus latidos y no se usa ninguno de sus datos. Acéptelo si reinstaló o reemplazó este equipo; recházelo si no. || Something{1}{2} 发送的此设备 ID 的标识与记录中的标识不同。在它被接受之前，它的心跳会被忽略，并且不会使用它的任何细节。如果您重新安装或更换了本机，请接受；如果您没有，请拒绝。
 
 # ---- device page: sharing, connections, timeline
-Sharing || Udostępnianie || Partage || Freigabe || Uso compartido
-Permission || Uprawnienie || Autorisation || Berechtigung || Permiso
-no expiry || bez wygaśnięcia || sans expiration || ohne Ablauf || sin caducidad
-Share revoked. || Udostępnianie cofnięte. || Partage révoqué. || Freigabe widerrufen. || Se revocó el uso compartido.
-Username is required. || Nazwa użytkownika jest wymagana. || Le nom d'utilisateur est obligatoire. || Der Benutzername ist erforderlich. || El nombre de usuario es obligatorio.
-Device shared. || Urządzenie udostępnione. || Appareil partagé. || Gerät freigegeben. || Dispositivo compartido.
-Not shared with anyone yet. || Nie udostępniono jeszcze nikomu. || Pas encore partagé. || Noch mit niemandem geteilt. || Aún no se comparte con nadie.
-Active connections || Aktywne połączenia || Connexions actives || Aktive Verbindungen || Conexiones activas
-Nobody is connected right now. || Nikt nie jest teraz połączony. || Personne n'est connecté en ce moment. || Im Moment ist niemand verbunden. || Nadie está conectado ahora.
-ending… || kończenie… || fermeture… || wird beendet… || finalizando…
-Disconnect || Rozłącz || Déconnecter || Trennen || Desconectar
-Disconnect all || Rozłącz wszystkich || Tout déconnecter || Alle trennen || Desconectar todo
-Connected from || Połączono z || Connecté depuis || Verbunden von || Conectado desde
-Address || Adres || Adresse || Adresse || Dirección
-Since || Od || Depuis || Seit || Desde
-The client will end it at its next check-in. || Klient zakończy je przy następnym zgłoszeniu. || Le client y mettra fin à son prochain contact. || Der Client beendet sie bei seiner nächsten Meldung. || El cliente la terminará en su próxima comprobación.
-Disconnect this connection? || Rozłączyć to połączenie? || Déconnecter cette connexion ? || Diese Verbindung trennen? || ¿Desconectar esta conexión?
-Disconnect everyone? || Rozłączyć wszystkich? || Déconnecter tout le monde ? || Alle trennen? || ¿Desconectar a todos?
-· ended {1} || · zakończono {1} || · terminée {1} || · beendet {1} || · finalizada {1}
-· still open or not reported closed || · nadal otwarte lub nie zgłoszono zamknięcia || · encore ouverte ou fermeture non signalée || · noch offen oder Ende nicht gemeldet || · sigue abierta o no se informó el cierre
-Note: {1} || Notatka: {1} || Note : {1} || Notiz: {1} || Nota: {1}
-Device registered{1} || Urządzenie zarejestrowane{1} || Appareil enregistré{1} || Gerät registriert{1} || Dispositivo registrado{1}
-Came back online (silent since {1}) || Znów online (milczało od {1}) || De nouveau en ligne (silencieux depuis {1}) || Wieder online (still seit {1}) || Volvió a conectarse (sin actividad desde {1})
-Came back online || Znów online || De nouveau en ligne || Wieder online || Volvió a conectarse
-Added by an import || Dodane przez import || Ajouté par un import || Durch einen Import hinzugefügt || Añadido por una importación
-The new install was accepted{1} || Nowa instalacja została zaakceptowana{1} || La nouvelle installation a été acceptée{1} || Die neue Installation wurde akzeptiert{1} || Se aceptó la instalación nueva{1}
-The new install was rejected{1} || Nowa instalacja została odrzucona{1} || La nouvelle installation a été rejetée{1} || Die neue Installation wurde abgelehnt{1} || Se rechazó la instalación nueva{1}
-Nothing recorded yet. || Nic jeszcze nie zapisano. || Rien d'enregistré pour l'instant. || Noch nichts aufgezeichnet. || Aún no hay nada registrado.
-Show older || Pokaż starsze || Afficher les plus anciens || Ältere anzeigen || Mostrar anteriores
-Timeline || Oś czasu || Chronologie || Zeitverlauf || Cronología
+Sharing || Udostępnianie || Partage || Freigabe || Uso compartido || Sharing
+Permission || Uprawnienie || Autorisation || Berechtigung || Permiso || Permission
+no expiry || bez wygaśnięcia || sans expiration || ohne Ablauf || sin caducidad || 无到期日
+Share revoked. || Udostępnianie cofnięte. || Partage révoqué. || Freigabe widerrufen. || Se revocó el uso compartido. || 共享已撤销。
+Username is required. || Nazwa użytkownika jest wymagana. || Le nom d'utilisateur est obligatoire. || Der Benutzername ist erforderlich. || El nombre de usuario es obligatorio. || 需要用户名。
+Device shared. || Urządzenie udostępnione. || Appareil partagé. || Gerät freigegeben. || Dispositivo compartido. || 设备已共享。
+Not shared with anyone yet. || Nie udostępniono jeszcze nikomu. || Pas encore partagé. || Noch mit niemandem geteilt. || Aún no se comparte con nadie. || 尚未与任何人共享。
+Active connections || Aktywne połączenia || Connexions actives || Aktive Verbindungen || Conexiones activas || 活动连接
+Nobody is connected right now. || Nikt nie jest teraz połączony. || Personne n'est connecté en ce moment. || Im Moment ist niemand verbunden. || Nadie está conectado ahora. || 目前没有人连接。
+ending… || kończenie… || fermeture… || wird beendet… || finalizando… || ending...
+Disconnect || Rozłącz || Déconnecter || Trennen || Desconectar || Disconnect
+Disconnect all || Rozłącz wszystkich || Tout déconnecter || Alle trennen || Desconectar todo || 断开所有
+Connected from || Połączono z || Connecté depuis || Verbunden von || Conectado desde || 连接自
+Address || Adres || Adresse || Adresse || Dirección || 地址
+Since || Od || Depuis || Seit || Desde || 自
+The client will end it at its next check-in. || Klient zakończy je przy następnym zgłoszeniu. || Le client y mettra fin à son prochain contact. || Der Client beendet sie bei seiner nächsten Meldung. || El cliente la terminará en su próxima comprobación. || 客户端将在下次签入时结束它。
+Disconnect this connection? || Rozłączyć to połączenie? || Déconnecter cette connexion ? || Diese Verbindung trennen? || ¿Desconectar esta conexión? || 断开此连接？
+Disconnect everyone? || Rozłączyć wszystkich? || Déconnecter tout le monde ? || Alle trennen? || ¿Desconectar a todos? || 断开所有人连接？
+· ended {1} || · zakończono {1} || · terminée {1} || · beendet {1} || · finalizada {1} || · 结束了 {1}
+· still open or not reported closed || · nadal otwarte lub nie zgłoszono zamknięcia || · encore ouverte ou fermeture non signalée || · noch offen oder Ende nicht gemeldet || · sigue abierta o no se informó el cierre || · 仍然打开或未报告关闭
+Note: {1} || Notatka: {1} || Note : {1} || Notiz: {1} || Nota: {1} || 注意：{1}
+Device registered{1} || Urządzenie zarejestrowane{1} || Appareil enregistré{1} || Gerät registriert{1} || Dispositivo registrado{1} || 设备已注册{1}
+Came back online (silent since {1}) || Znów online (milczało od {1}) || De nouveau en ligne (silencieux depuis {1}) || Wieder online (still seit {1}) || Volvió a conectarse (sin actividad desde {1}) || 重新上线（自 {1} 以来保持沉默）
+Came back online || Znów online || De nouveau en ligne || Wieder online || Volvió a conectarse || 重新上线
+Added by an import || Dodane przez import || Ajouté par un import || Durch einen Import hinzugefügt || Añadido por una importación || 通过导入添加
+The new install was accepted{1} || Nowa instalacja została zaakceptowana{1} || La nouvelle installation a été acceptée{1} || Die neue Installation wurde akzeptiert{1} || Se aceptó la instalación nueva{1} || 新安装被接受{1}
+The new install was rejected{1} || Nowa instalacja została odrzucona{1} || La nouvelle installation a été rejetée{1} || Die neue Installation wurde abgelehnt{1} || Se rechazó la instalación nueva{1} || 新安装被拒绝{1}
+Nothing recorded yet. || Nic jeszcze nie zapisano. || Rien d'enregistré pour l'instant. || Noch nichts aufgezeichnet. || Aún no hay nada registrado. || 尚未记录任何内容。
+Show older || Pokaż starsze || Afficher les plus anciens || Ältere anzeigen || Mostrar anteriores || 显示较旧的
+Timeline || Oś czasu || Chronologie || Zeitverlauf || Cronología || 时间线
 
 # ---- groups and tags
-New group || Nowa grupa || Nouveau groupe || Neue Gruppe || Nuevo grupo
-No groups yet. || Nie ma jeszcze grup. || Aucun groupe pour l'instant. || Noch keine Gruppen. || Aún no hay grupos.
-Strategy updated. || Strategia zaktualizowana. || Stratégie mise à jour. || Strategie aktualisiert. || Estrategia actualizada.
-Delete this group? Devices in it will become ungrouped. || Usunąć tę grupę? Urządzenia w niej zostaną bez grupy. || Supprimer ce groupe ? Les appareils qu'il contient n'auront plus de groupe. || Diese Gruppe löschen? Die Geräte darin sind danach keiner Gruppe zugeordnet. || ¿Eliminar este grupo? Los dispositivos que contiene quedarán sin grupo.
-Name is required. || Nazwa jest wymagana. || Le nom est obligatoire. || Der Name ist erforderlich. || El nombre es obligatorio.
-Group created. || Grupa utworzona. || Groupe créé. || Gruppe erstellt. || Grupo creado.
-New tag || Nowy tag || Nouvelle étiquette || Neues Tag || Nueva etiqueta
-No tags yet. || Nie ma jeszcze tagów. || Aucune étiquette pour l'instant. || Noch keine Tags. || Aún no hay etiquetas.
-Delete this tag? It will be removed from every device. || Usunąć ten tag? Zostanie usunięty ze wszystkich urządzeń. || Supprimer cette étiquette ? Elle sera retirée de tous les appareils. || Dieses Tag löschen? Es wird von allen Geräten entfernt. || ¿Eliminar esta etiqueta? Se quitará de todos los dispositivos.
-Tag created. || Tag utworzony. || Étiquette créée. || Tag erstellt. || Etiqueta creada.
+New group || Nowa grupa || Nouveau groupe || Neue Gruppe || Nuevo grupo || 新组
+No groups yet. || Nie ma jeszcze grup. || Aucun groupe pour l'instant. || Noch keine Gruppen. || Aún no hay grupos. || 尚无组。
+Strategy updated. || Strategia zaktualizowana. || Stratégie mise à jour. || Strategie aktualisiert. || Estrategia actualizada. || 策略已更新。
+Delete this group? Devices in it will become ungrouped. || Usunąć tę grupę? Urządzenia w niej zostaną bez grupy. || Supprimer ce groupe ? Les appareils qu'il contient n'auront plus de groupe. || Diese Gruppe löschen? Die Geräte darin sind danach keiner Gruppe zugeordnet. || ¿Eliminar este grupo? Los dispositivos que contiene quedarán sin grupo. || 删除这个群组？其中的设备将取消分组。
+Name is required. || Nazwa jest wymagana. || Le nom est obligatoire. || Der Name ist erforderlich. || El nombre es obligatorio. || 名称为必填项。
+Group created. || Grupa utworzona. || Groupe créé. || Gruppe erstellt. || Grupo creado. || 组已创建。
+New tag || Nowy tag || Nouvelle étiquette || Neues Tag || Nueva etiqueta || 新标签
+No tags yet. || Nie ma jeszcze tagów. || Aucune étiquette pour l'instant. || Noch keine Tags. || Aún no hay etiquetas. || 尚无标签。
+Delete this tag? It will be removed from every device. || Usunąć ten tag? Zostanie usunięty ze wszystkich urządzeń. || Supprimer cette étiquette ? Elle sera retirée de tous les appareils. || Dieses Tag löschen? Es wird von allen Geräten entfernt. || ¿Eliminar esta etiqueta? Se quitará de todos los dispositivos. || 删除这个标签？它将从每个设备中删除。
+Tag created. || Tag utworzony. || Étiquette créée. || Tag erstellt. || Etiqueta creada. || 已创建标签。
 
 # ---- dashboard
-Total devices || Wszystkie urządzenia || Appareils au total || Geräte insgesamt || Dispositivos en total
-Recent activity || Ostatnia aktywność || Activité récente || Letzte Aktivität || Actividad reciente
-Dashboard stats require administrator access. || Statystyki pulpitu wymagają uprawnień administratora. || Les statistiques du tableau de bord nécessitent les droits d'administrateur. || Die Statistiken der Übersicht erfordern Administratorrechte. || Las estadísticas del panel requieren permisos de administrador.
-Failed to load dashboard stats: {1} || Nie udało się wczytać statystyk pulpitu: {1} || Impossible de charger les statistiques : {1} || Statistiken konnten nicht geladen werden: {1} || No se pudieron cargar las estadísticas: {1}
-1 new device registered in the last 24 hours || 1 nowe urządzenie zarejestrowane w ciągu ostatnich 24 godzin || 1 nouvel appareil enregistré ces dernières 24 heures || 1 neues Gerät in den letzten 24 Stunden registriert || 1 dispositivo nuevo registrado en las últimas 24 horas
-{1} new devices registered in the last 24 hours || Nowe urządzenia zarejestrowane w ciągu ostatnich 24 godzin: {1} || {1} nouveaux appareils enregistrés ces dernières 24 heures || {1} neue Geräte in den letzten 24 Stunden registriert || {1} dispositivos nuevos registrados en las últimas 24 horas
-1 device runs an outdated RustDesk client || 1 urządzenie ma nieaktualnego klienta RustDesk || 1 appareil utilise un client RustDesk obsolète || 1 Gerät nutzt einen veralteten RustDesk-Client || 1 dispositivo usa un cliente de RustDesk desactualizado
-{1} devices run an outdated RustDesk client || Urządzenia z nieaktualnym klientem RustDesk: {1} || {1} appareils utilisent un client RustDesk obsolète || {1} Geräte nutzen einen veralteten RustDesk-Client || {1} dispositivos usan un cliente de RustDesk desactualizado
-1 device receives no strategy || 1 urządzenie nie otrzymuje żadnej strategii || 1 appareil ne reçoit aucune stratégie || 1 Gerät erhält keine Strategie || 1 dispositivo no recibe ninguna estrategia
-{1} devices receive no strategy || Urządzenia bez żadnej strategii: {1} || {1} appareils ne reçoivent aucune stratégie || {1} Geräte erhalten keine Strategie || {1} dispositivos no reciben ninguna estrategia
-1 archived device || 1 zarchiwizowane urządzenie || 1 appareil archivé || 1 archiviertes Gerät || 1 dispositivo archivado
-{1} archived devices || Zarchiwizowane urządzenia: {1} || {1} appareils archivés || {1} archivierte Geräte || {1} dispositivos archivados
+Total devices || Wszystkie urządzenia || Appareils au total || Geräte insgesamt || Dispositivos en total || 设备总数
+Recent activity || Ostatnia aktywność || Activité récente || Letzte Aktivität || Actividad reciente || 最近活动
+Dashboard stats require administrator access. || Statystyki pulpitu wymagają uprawnień administratora. || Les statistiques du tableau de bord nécessitent les droits d'administrateur. || Die Statistiken der Übersicht erfordern Administratorrechte. || Las estadísticas del panel requieren permisos de administrador. || 仪表板统计信息需要管理员访问权限。
+Failed to load dashboard stats: {1} || Nie udało się wczytać statystyk pulpitu: {1} || Impossible de charger les statistiques : {1} || Statistiken konnten nicht geladen werden: {1} || No se pudieron cargar las estadísticas: {1} || 无法加载仪表板统计信息：{1}
+1 new device registered in the last 24 hours || 1 nowe urządzenie zarejestrowane w ciągu ostatnich 24 godzin || 1 nouvel appareil enregistré ces dernières 24 heures || 1 neues Gerät in den letzten 24 Stunden registriert || 1 dispositivo nuevo registrado en las últimas 24 horas || 1 过去 24 小时内注册的新设备
+{1} new devices registered in the last 24 hours || Nowe urządzenia zarejestrowane w ciągu ostatnich 24 godzin: {1} || {1} nouveaux appareils enregistrés ces dernières 24 heures || {1} neue Geräte in den letzten 24 Stunden registriert || {1} dispositivos nuevos registrados en las últimas 24 horas || {1} 过去 24 小时内注册的新设备
+1 device runs an outdated RustDesk client || 1 urządzenie ma nieaktualnego klienta RustDesk || 1 appareil utilise un client RustDesk obsolète || 1 Gerät nutzt einen veralteten RustDesk-Client || 1 dispositivo usa un cliente de RustDesk desactualizado || 1 设备运行过时的 RustDesk 客户端
+{1} devices run an outdated RustDesk client || Urządzenia z nieaktualnym klientem RustDesk: {1} || {1} appareils utilisent un client RustDesk obsolète || {1} Geräte nutzen einen veralteten RustDesk-Client || {1} dispositivos usan un cliente de RustDesk desactualizado || {1} 设备运行过时的 RustDesk 客户端
+1 device receives no strategy || 1 urządzenie nie otrzymuje żadnej strategii || 1 appareil ne reçoit aucune stratégie || 1 Gerät erhält keine Strategie || 1 dispositivo no recibe ninguna estrategia || 1 个设备未收到策略
+{1} devices receive no strategy || Urządzenia bez żadnej strategii: {1} || {1} appareils ne reçoivent aucune stratégie || {1} Geräte erhalten keine Strategie || {1} dispositivos no reciben ninguna estrategia || {1} 设备未收到策略
+1 archived device || 1 zarchiwizowane urządzenie || 1 appareil archivé || 1 archiviertes Gerät || 1 dispositivo archivado || 1 已归档设备
+{1} archived devices || Zarchiwizowane urządzenia: {1} || {1} appareils archivés || {1} archivierte Geräte || {1} dispositivos archivados || {1} 已归档设备
 
 # ---- web client (button on the device page and the launcher page)
-Open in browser || Otwórz w przeglądarce || Ouvrir dans le navigateur || Im Browser öffnen || Abrir en el navegador
-Open in RustDesk || Otwórz w RustDesk || Ouvrir dans RustDesk || In RustDesk öffnen || Abrir en RustDesk
-Control this device in a browser tab. You type the device's password there; it goes to the device, not to this server. || Steruj tym urządzeniem w karcie przeglądarki. Hasło urządzenia wpisujesz tam; trafia ono do urządzenia, nie do tego serwera. || Contrôlez cet appareil dans un onglet du navigateur. Vous y saisissez le mot de passe de l'appareil ; il va à l'appareil, pas à ce serveur. || Steuern Sie dieses Gerät in einem Browser-Tab. Das Passwort des Geräts geben Sie dort ein; es geht an das Gerät, nicht an diesen Server. || Controle este dispositivo en una pestaña del navegador. Allí escribe la contraseña del dispositivo; va al dispositivo, no a este servidor.
-Opening the web client... || Otwieranie klienta webowego... || Ouverture du client web... || Web-Client wird geöffnet... || Abriendo el cliente web...
-Back to devices || Wróć do urządzeń || Retour aux appareils || Zurück zu den Geräten || Volver a los dispositivos
-Open the web client from a device: click its ID and choose “Open in browser”. || Otwórz klienta webowego z urządzenia: kliknij jego ID i wybierz „Otwórz w przeglądarce”. || Ouvrez le client web depuis un appareil : cliquez sur son ID et choisissez « Ouvrir dans le navigateur ». || Öffnen Sie den Web-Client bei einem Gerät: Klicken Sie auf seine ID und wählen Sie „Im Browser öffnen“. || Abra el cliente web desde un dispositivo: haga clic en su ID y elija «Abrir en el navegador».
-!The web client could not be loaded: {1} || Nie udało się wczytać klienta webowego: {1} || Le client web n'a pas pu être chargé : {1} || Der Web-Client konnte nicht geladen werden: {1} || No se pudo cargar el cliente web: {1}
+Open in browser || Otwórz w przeglądarce || Ouvrir dans le navigateur || Im Browser öffnen || Abrir en el navegador || 在浏览器中打开
+Open in RustDesk || Otwórz w RustDesk || Ouvrir dans RustDesk || In RustDesk öffnen || Abrir en RustDesk || 在 RustDesk
+Control this device in a browser tab. You type the device's password there; it goes to the device, not to this server. || Steruj tym urządzeniem w karcie przeglądarki. Hasło urządzenia wpisujesz tam; trafia ono do urządzenia, nie do tego serwera. || Contrôlez cet appareil dans un onglet du navigateur. Vous y saisissez le mot de passe de l'appareil ; il va à l'appareil, pas à ce serveur. || Steuern Sie dieses Gerät in einem Browser-Tab. Das Passwort des Geräts geben Sie dort ein; es geht an das Gerät, nicht an diesen Server. || Controle este dispositivo en una pestaña del navegador. Allí escribe la contraseña del dispositivo; va al dispositivo, no a este servidor. || 中打开，在浏览器选项卡中控制此设备。您在那里输入设备的密码；它转到设备，而不是此服务器。
+Opening the web client... || Otwieranie klienta webowego... || Ouverture du client web... || Web-Client wird geöffnet... || Abriendo el cliente web... || 打开 Web 客户端...
+Back to devices || Wróć do urządzeń || Retour aux appareils || Zurück zu den Geräten || Volver a los dispositivos || 返回设备
+Open the web client from a device: click its ID and choose “Open in browser”. || Otwórz klienta webowego z urządzenia: kliknij jego ID i wybierz „Otwórz w przeglądarce”. || Ouvrez le client web depuis un appareil : cliquez sur son ID et choisissez « Ouvrir dans le navigateur ». || Öffnen Sie den Web-Client bei einem Gerät: Klicken Sie auf seine ID und wählen Sie „Im Browser öffnen“. || Abra el cliente web desde un dispositivo: haga clic en su ID y elija «Abrir en el navegador». || 从设备打开 Web 客户端：单击其 ID 并选择“在浏览器中打开”。
+!The web client could not be loaded: {1} || Nie udało się wczytać klienta webowego: {1} || Le client web n'a pas pu être chargé : {1} || Der Web-Client konnte nicht geladen werden: {1} || No se pudo cargar el cliente web: {1} || !！无法加载 Web 客户端：{1}
 
 # ---- Dashboard: is this the latest build?
-Latest version || Najnowsza wersja || Dernière version || Neueste Version || Última versión
-Check again || Sprawdź ponownie || Vérifier à nouveau || Erneut prüfen || Comprobar de nuevo
-Up to date || Aktualna || À jour || Aktuell || Al día
-Ahead of the latest published build || Nowsza niż ostatnia opublikowana wersja || En avance sur la dernière version publiée || Neuer als die letzte veröffentlichte Version || Más reciente que la última versión publicada
-A local build: GitHub does not know this commit || Wersja lokalna: GitHub nie zna tego commita || Version locale : GitHub ne connaît pas ce commit || Lokaler Build: GitHub kennt diesen Commit nicht || Compilación local: GitHub no conoce este commit
-Unknown: this build does not know its commit || Nieznana: ta wersja nie zna swojego commita || Inconnue : cette version ne connaît pas son commit || Unbekannt: dieser Build kennt seinen Commit nicht || Desconocida: esta versión no conoce su commit
-Not checked (UPDATE_CHECK_ENABLED is off) || Nie sprawdzano (UPDATE_CHECK_ENABLED jest wyłączone) || Non vérifié (UPDATE_CHECK_ENABLED est désactivé) || Nicht geprüft (UPDATE_CHECK_ENABLED ist aus) || No comprobado (UPDATE_CHECK_ENABLED está desactivado)
-!{1} commit(s) behind the latest || {1} commit(y) za najnowszą wersją || {1} commit(s) de retard sur la dernière version || {1} Commit(s) hinter der neuesten Version || {1} commit(s) por detrás de la última versión
-!{1} commit(s) behind the latest, and has changes of its own || {1} commit(y) za najnowszą wersją i ma własne zmiany || {1} commit(s) de retard sur la dernière version, avec ses propres modifications || {1} Commit(s) hinter der neuesten Version und mit eigenen Änderungen || {1} commit(s) por detrás de la última versión y con cambios propios
-!Could not check: {1} || Nie udało się sprawdzić: {1} || Vérification impossible : {1} || Prüfung nicht möglich: {1} || No se pudo comprobar: {1}
-!A newer version is available ({1} commit(s) ahead). Pull the new image and recreate the container. || Dostępna jest nowsza wersja (o {1} commit(y) dalej). Pobierz nowy obraz i utwórz kontener ponownie. || Une version plus récente est disponible ({1} commit(s) d'avance). Récupérez la nouvelle image et recréez le conteneur. || Eine neuere Version ist verfügbar ({1} Commit(s) weiter). Laden Sie das neue Image und erstellen Sie den Container neu. || Hay una versión más reciente ({1} commit(s) más). Descargue la nueva imagen y vuelva a crear el contenedor.
-!A newer version exists ({1} commit(s) ahead), but its image is not published yet: it is probably still being built. || Istnieje nowsza wersja (o {1} commit(y) dalej), ale jej obraz nie jest jeszcze opublikowany: prawdopodobnie jest jeszcze budowany. || Une version plus récente existe ({1} commit(s) d'avance), mais son image n'est pas encore publiée : elle est probablement en cours de construction. || Eine neuere Version existiert ({1} Commit(s) weiter), ihr Image ist aber noch nicht veröffentlicht: es wird wohl noch gebaut. || Existe una versión más reciente ({1} commit(s) más), pero su imagen aún no está publicada: probablemente se está construyendo.
-!A newer version exists ({1} commit(s) ahead). Pull the new image once it is published. || Istnieje nowsza wersja (o {1} commit(y) dalej). Pobierz nowy obraz, gdy zostanie opublikowany. || Une version plus récente existe ({1} commit(s) d'avance). Récupérez la nouvelle image une fois publiée. || Eine neuere Version existiert ({1} Commit(s) weiter). Laden Sie das neue Image, sobald es veröffentlicht ist. || Existe una versión más reciente ({1} commit(s) más). Descargue la nueva imagen cuando se publique.
-!A newer version is available ({1} commit(s) ahead of this build). Pull it and restart the server. || Dostępna jest nowsza wersja (o {1} commit(y) dalej niż ta). Pobierz ją i uruchom serwer ponownie. || Une version plus récente est disponible ({1} commit(s) d'avance sur celle-ci). Récupérez-la et redémarrez le serveur. || Eine neuere Version ist verfügbar ({1} Commit(s) weiter als dieser Build). Holen Sie sie und starten Sie den Server neu. || Hay una versión más reciente ({1} commit(s) más que esta). Descárguela y reinicie el servidor.
-Checking the connection to the RustDesk servers... || Sprawdzanie połączenia z serwerami RustDesk... || Vérification de la connexion aux serveurs RustDesk... || Verbindung zu den RustDesk-Servern wird geprüft... || Comprobando la conexión con los servidores de RustDesk...
-Try anyway || Spróbuj mimo to || Essayer quand même || Trotzdem versuchen || Intentar de todos modos
+Latest version || Najnowsza wersja || Dernière version || Neueste Version || Última versión || 最新版本
+Check again || Sprawdź ponownie || Vérifier à nouveau || Erneut prüfen || Comprobar de nuevo || 再次检查
+Up to date || Aktualna || À jour || Aktuell || Al día || 最新
+Ahead of the latest published build || Nowsza niż ostatnia opublikowana wersja || En avance sur la dernière version publiée || Neuer als die letzte veröffentlichte Version || Más reciente que la última versión publicada || 领先于最新发布的版本
+A local build: GitHub does not know this commit || Wersja lokalna: GitHub nie zna tego commita || Version locale : GitHub ne connaît pas ce commit || Lokaler Build: GitHub kennt diesen Commit nicht || Compilación local: GitHub no conoce este commit || 本地构建：GitHub 不知道此提交
+Unknown: this build does not know its commit || Nieznana: ta wersja nie zna swojego commita || Inconnue : cette version ne connaît pas son commit || Unbekannt: dieser Build kennt seinen Commit nicht || Desconocida: esta versión no conoce su commit || Unknown：此构建不知道其提交
+Not checked (UPDATE_CHECK_ENABLED is off) || Nie sprawdzano (UPDATE_CHECK_ENABLED jest wyłączone) || Non vérifié (UPDATE_CHECK_ENABLED est désactivé) || Nicht geprüft (UPDATE_CHECK_ENABLED ist aus) || No comprobado (UPDATE_CHECK_ENABLED está desactivado) || 未检查（UPDATE_CHECK_ENABLED 关闭）
+!{1} commit(s) behind the latest || {1} commit(y) za najnowszą wersją || {1} commit(s) de retard sur la dernière version || {1} Commit(s) hinter der neuesten Version || {1} commit(s) por detrás de la última versión || !!{1} 提交位于最新的
+!{1} commit(s) behind the latest, and has changes of its own || {1} commit(y) za najnowszą wersją i ma własne zmiany || {1} commit(s) de retard sur la dernière version, avec ses propres modifications || {1} Commit(s) hinter der neuesten Version und mit eigenen Änderungen || {1} commit(s) por detrás de la última versión y con cambios propios || !!{1} 提交后面，并且有自己的更改
+!Could not check: {1} || Nie udało się sprawdzić: {1} || Vérification impossible : {1} || Prüfung nicht möglich: {1} || No se pudo comprobar: {1} || !！无法检查：{1}
+!A newer version is available ({1} commit(s) ahead). Pull the new image and recreate the container. || Dostępna jest nowsza wersja (o {1} commit(y) dalej). Pobierz nowy obraz i utwórz kontener ponownie. || Une version plus récente est disponible ({1} commit(s) d'avance). Récupérez la nouvelle image et recréez le conteneur. || Eine neuere Version ist verfügbar ({1} Commit(s) weiter). Laden Sie das neue Image und erstellen Sie den Container neu. || Hay una versión más reciente ({1} commit(s) más). Descargue la nueva imagen y vuelva a crear el contenedor. || !！有更新的版本可用（{1} 提前提交）。拉取新映像并重新创建容器。
+!A newer version exists ({1} commit(s) ahead), but its image is not published yet: it is probably still being built. || Istnieje nowsza wersja (o {1} commit(y) dalej), ale jej obraz nie jest jeszcze opublikowany: prawdopodobnie jest jeszcze budowany. || Une version plus récente existe ({1} commit(s) d'avance), mais son image n'est pas encore publiée : elle est probablement en cours de construction. || Eine neuere Version existiert ({1} Commit(s) weiter), ihr Image ist aber noch nicht veröffentlicht: es wird wohl noch gebaut. || Existe una versión más reciente ({1} commit(s) más), pero su imagen aún no está publicada: probablemente se está construyendo. || !！存在较新的版本（前面的 {1} 提交），但其映像尚未发布：它可能仍在构建中。
+!A newer version exists ({1} commit(s) ahead). Pull the new image once it is published. || Istnieje nowsza wersja (o {1} commit(y) dalej). Pobierz nowy obraz, gdy zostanie opublikowany. || Une version plus récente existe ({1} commit(s) d'avance). Récupérez la nouvelle image une fois publiée. || Eine neuere Version existiert ({1} Commit(s) weiter). Laden Sie das neue Image, sobald es veröffentlicht ist. || Existe una versión más reciente ({1} commit(s) más). Descargue la nueva imagen cuando se publique. || !！存在较新的版本（前面的 {1} 提交）。新镜像发布后就拉取它。
+!A newer version is available ({1} commit(s) ahead of this build). Pull it and restart the server. || Dostępna jest nowsza wersja (o {1} commit(y) dalej niż ta). Pobierz ją i uruchom serwer ponownie. || Une version plus récente est disponible ({1} commit(s) d'avance sur celle-ci). Récupérez-la et redémarrez le serveur. || Eine neuere Version ist verfügbar ({1} Commit(s) weiter als dieser Build). Holen Sie sie und starten Sie den Server neu. || Hay una versión más reciente ({1} commit(s) más que esta). Descárguela y reinicie el servidor. || !！有更新的版本可用（{1} 在此构建之前提交）。拉它并重新启动服务器。
+Checking the connection to the RustDesk servers... || Sprawdzanie połączenia z serwerami RustDesk... || Vérification de la connexion aux serveurs RustDesk... || Verbindung zu den RustDesk-Servern wird geprüft... || Comprobando la conexión con los servidores de RustDesk... || 检查与 RustDesk 服务器的连接...
+Try anyway || Spróbuj mimo to || Essayer quand même || Trotzdem versuchen || Intentar de todos modos || 无论如何尝试
 
 # ---- web client (its screens are translated from this catalog like the WebUI's)
-Send || Wyślij || Envoyer || Senden || Enviar
-Receive || Odbierz || Recevoir || Empfangen || Recibir
-Chat || Czat || Chat || Chat || Chat
-Hidden files || Ukryte pliki || Fichiers cachés || Versteckte Dateien || Archivos ocultos
-This computer || Ten komputer || Cet ordinateur || Dieser Computer || Este equipo
-Remote computer || Komputer zdalny || Ordinateur distant || Entfernter Computer || Equipo remoto
-Transfers || Transfery || Transferts || Übertragungen || Transferencias
-Event log || Dziennik zdarzeń || Journal des événements || Ereignisprotokoll || Registro de eventos
-Keys || Klawisze || Touches || Tasten || Teclas
-Pointer || Wskaźnik || Pointeur || Zeiger || Puntero
-Clipboard || Schowek || Presse-papiers || Zwischenablage || Portapapeles
-Frames dropped || Pominięte klatki || Images perdues || Verworfene Frames || Fotogramas descartados
-Resolution || Rozdzielczość || Résolution || Auflösung || Resolución
-Bitrate || Przepływność || Débit || Bitrate || Tasa de bits
-Stream || Strumień || Flux || Stream || Transmisión
-Fit to screen || Dopasuj do ekranu || Ajuster à l'écran || An Bildschirm anpassen || Ajustar a la pantalla
-View only || Tylko podgląd || Lecture seule || Nur ansehen || Solo ver
-Message the remote user… || Napisz do zdalnego użytkownika… || Écrire à l'utilisateur distant… || Nachricht an den entfernten Benutzer… || Mensaje al usuario remoto…
-Send keystrokes || Wyślij naciśnięcia klawiszy || Envoyer les frappes || Tastenanschläge senden || Enviar pulsaciones
-Rename || Zmień nazwę || Renommer || Umbenennen || Renombrar
-New folder || Nowy folder || Nouveau dossier || Neuer Ordner || Nueva carpeta
+Send || Wyślij || Envoyer || Senden || Enviar || Send
+Receive || Odbierz || Recevoir || Empfangen || Recibir || Receive
+Chat || Czat || Chat || Chat || Chat || Chat
+Hidden files || Ukryte pliki || Fichiers cachés || Versteckte Dateien || Archivos ocultos || 隐藏文件
+This computer || Ten komputer || Cet ordinateur || Dieser Computer || Este equipo || 本计算机
+Remote computer || Komputer zdalny || Ordinateur distant || Entfernter Computer || Equipo remoto || 远程计算机
+Transfers || Transfery || Transferts || Übertragungen || Transferencias || 传输
+Event log || Dziennik zdarzeń || Journal des événements || Ereignisprotokoll || Registro de eventos || 事件日志
+Keys || Klawisze || Touches || Tasten || Teclas || 键
+Pointer || Wskaźnik || Pointeur || Zeiger || Puntero || 指针
+Clipboard || Schowek || Presse-papiers || Zwischenablage || Portapapeles || 剪贴板
+Frames dropped || Pominięte klatki || Images perdues || Verworfene Frames || Fotogramas descartados || 丢弃的帧
+Resolution || Rozdzielczość || Résolution || Auflösung || Resolución || 分辨率
+Bitrate || Przepływność || Débit || Bitrate || Tasa de bits || 比特率
+Stream || Strumień || Flux || Stream || Transmisión || 流
+Fit to screen || Dopasuj do ekranu || Ajuster à l'écran || An Bildschirm anpassen || Ajustar a la pantalla || 适合屏幕
+View only || Tylko podgląd || Lecture seule || Nur ansehen || Solo ver || 仅查看
+Message the remote user… || Napisz do zdalnego użytkownika… || Écrire à l'utilisateur distant… || Nachricht an den entfernten Benutzer… || Mensaje al usuario remoto… || 向远程用户发送消息...
+Send keystrokes || Wyślij naciśnięcia klawiszy || Envoyer les frappes || Tastenanschläge senden || Enviar pulsaciones || 发送击键
+Rename || Zmień nazwę || Renommer || Umbenennen || Renombrar || 重命名
+New folder || Nowy folder || Nouveau dossier || Neuer Ordner || Nueva carpeta || 新文件夹
 
 # ---- approval of new devices
-Waiting for approval || Czeka na zatwierdzenie || En attente d'approbation || Wartet auf Freigabe || Pendiente de aprobación
-Pending || Oczekuje || En attente || Ausstehend || Pendiente
-Rejected || Odrzucone || Rejeté || Abgelehnt || Rechazado
-Approve || Zatwierdź || Approuver || Freigeben || Aprobar
-An administrator turned this device down; nothing it sends is used || Administrator odrzucił to urządzenie; nic, co wysyła, nie jest używane || Un administrateur a refusé cet appareil ; rien de ce qu'il envoie n'est utilisé || Ein Administrator hat dieses Gerät abgelehnt; nichts, was es sendet, wird verwendet || Un administrador rechazó este dispositivo; nada de lo que envía se utiliza
-Waiting for an administrator to approve it || Czeka, aż administrator je zatwierdzi || Attend l'approbation d'un administrateur || Wartet auf die Freigabe durch einen Administrator || Espera la aprobación de un administrador
-{1} new device(s) are waiting for your approval. || Nowe urządzenia czekające na zatwierdzenie: {1}. || {1} nouvel(aux) appareil(s) attend(ent) votre approbation. || {1} neue(s) Gerät(e) warten auf Ihre Freigabe. || {1} dispositivo(s) nuevo(s) esperan su aprobación.
-1 new device is waiting for your approval || 1 nowe urządzenie czeka na zatwierdzenie || 1 nouvel appareil attend votre approbation || 1 neues Gerät wartet auf Ihre Freigabe || 1 dispositivo nuevo espera su aprobación
-{1} new devices are waiting for your approval || Nowe urządzenia czekające na zatwierdzenie: {1} || {1} nouveaux appareils attendent votre approbation || {1} neue Geräte warten auf Ihre Freigabe || {1} dispositivos nuevos esperan su aprobación
-This device was rejected. || To urządzenie zostało odrzucone. || Cet appareil a été rejeté. || Dieses Gerät wurde abgelehnt. || Este dispositivo fue rechazado.
-This device is waiting for approval. || To urządzenie czeka na zatwierdzenie. || Cet appareil attend son approbation. || Dieses Gerät wartet auf Freigabe. || Este dispositivo espera su aprobación.
-You rejected this device. Nothing it sends is used; approve it to manage it after all, or delete it. || Odrzucono to urządzenie. Nic, co wysyła, nie jest używane; zatwierdź je, aby jednak nim zarządzać, albo usuń. || Vous avez rejeté cet appareil. Rien de ce qu'il envoie n'est utilisé ; approuvez-le pour le gérer malgré tout, ou supprimez-le. || Sie haben dieses Gerät abgelehnt. Nichts, was es sendet, wird verwendet; geben Sie es frei, um es doch zu verwalten, oder löschen Sie es. || Rechazó este dispositivo. Nada de lo que envía se utiliza; apruébelo para gestionarlo de todos modos, o elimínelo.
-This device is new and waiting for your approval. It is given no policy and cannot be opened in the browser until you approve it. Check that the ID, host name and address are ones you recognise. || To urządzenie jest nowe i czeka na Twoje zatwierdzenie. Nie dostaje żadnej polityki i nie można go otworzyć w przeglądarce, dopóki go nie zatwierdzisz. Sprawdź, czy ID, nazwa hosta i adres są Ci znane. || Cet appareil est nouveau et attend votre approbation. Il ne reçoit aucune stratégie et ne peut pas être ouvert dans le navigateur tant que vous ne l'avez pas approuvé. Vérifiez que l'ID, le nom d'hôte et l'adresse vous sont connus. || Dieses Gerät ist neu und wartet auf Ihre Freigabe. Es erhält keine Richtlinie und lässt sich im Browser nicht öffnen, bis Sie es freigeben. Prüfen Sie, ob ID, Hostname und Adresse Ihnen bekannt sind. || Este dispositivo es nuevo y espera su aprobación. No recibe ninguna política y no se puede abrir en el navegador hasta que lo apruebe. Compruebe que el ID, el nombre de host y la dirección le resulten conocidos.
-The device was approved. || Urządzenie zostało zatwierdzone. || L'appareil a été approuvé. || Das Gerät wurde freigegeben. || El dispositivo fue aprobado.
-The device was rejected. || Urządzenie zostało odrzucone. || L'appareil a été rejeté. || Das Gerät wurde abgelehnt. || El dispositivo fue rechazado.
-Approved by an administrator || Zatwierdzone przez administratora || Approuvé par un administrateur || Von einem Administrator freigegeben || Aprobado por un administrador
-Rejected by an administrator || Odrzucone przez administratora || Rejeté par un administrateur || Von einem Administrator abgelehnt || Rechazado por un administrador
+Waiting for approval || Czeka na zatwierdzenie || En attente d'approbation || Wartet auf Freigabe || Pendiente de aprobación || 等待批准
+Pending || Oczekuje || En attente || Ausstehend || Pendiente || 待处理
+Rejected || Odrzucone || Rejeté || Abgelehnt || Rechazado || 已拒绝
+Approve || Zatwierdź || Approuver || Freigeben || Aprobar || 批准
+An administrator turned this device down; nothing it sends is used || Administrator odrzucił to urządzenie; nic, co wysyła, nie jest używane || Un administrateur a refusé cet appareil ; rien de ce qu'il envoie n'est utilisé || Ein Administrator hat dieses Gerät abgelehnt; nichts, was es sendet, wird verwendet || Un administrador rechazó este dispositivo; nada de lo que envía se utiliza || 管理员已关闭此设备；它发送的任何内容均未使用
+Waiting for an administrator to approve it || Czeka, aż administrator je zatwierdzi || Attend l'approbation d'un administrateur || Wartet auf die Freigabe durch einen Administrator || Espera la aprobación de un administrador || 正在等待管理员批准
+{1} new device(s) are waiting for your approval. || Nowe urządzenia czekające na zatwierdzenie: {1}. || {1} nouvel(aux) appareil(s) attend(ent) votre approbation. || {1} neue(s) Gerät(e) warten auf Ihre Freigabe. || {1} dispositivo(s) nuevo(s) esperan su aprobación. || {1}新设备正在等待您的批准。
+1 new device is waiting for your approval || 1 nowe urządzenie czeka na zatwierdzenie || 1 nouvel appareil attend votre approbation || 1 neues Gerät wartet auf Ihre Freigabe || 1 dispositivo nuevo espera su aprobación || 1 个新设备正在等待您的批准
+{1} new devices are waiting for your approval || Nowe urządzenia czekające na zatwierdzenie: {1} || {1} nouveaux appareils attendent votre approbation || {1} neue Geräte warten auf Ihre Freigabe || {1} dispositivos nuevos esperan su aprobación || {1} 新设备正在等待您的批准
+This device was rejected. || To urządzenie zostało odrzucone. || Cet appareil a été rejeté. || Dieses Gerät wurde abgelehnt. || Este dispositivo fue rechazado. || 此设备已被拒绝。
+This device is waiting for approval. || To urządzenie czeka na zatwierdzenie. || Cet appareil attend son approbation. || Dieses Gerät wartet auf Freigabe. || Este dispositivo espera su aprobación. || 此设备正在等待批准。
+You rejected this device. Nothing it sends is used; approve it to manage it after all, or delete it. || Odrzucono to urządzenie. Nic, co wysyła, nie jest używane; zatwierdź je, aby jednak nim zarządzać, albo usuń. || Vous avez rejeté cet appareil. Rien de ce qu'il envoie n'est utilisé ; approuvez-le pour le gérer malgré tout, ou supprimez-le. || Sie haben dieses Gerät abgelehnt. Nichts, was es sendet, wird verwendet; geben Sie es frei, um es doch zu verwalten, oder löschen Sie es. || Rechazó este dispositivo. Nada de lo que envía se utiliza; apruébelo para gestionarlo de todos modos, o elimínelo. || 您拒绝了此设备。它发送的任何内容都没有被使用；批准它来管理它，或者删除它。
+This device is new and waiting for your approval. It is given no policy and cannot be opened in the browser until you approve it. Check that the ID, host name and address are ones you recognise. || To urządzenie jest nowe i czeka na Twoje zatwierdzenie. Nie dostaje żadnej polityki i nie można go otworzyć w przeglądarce, dopóki go nie zatwierdzisz. Sprawdź, czy ID, nazwa hosta i adres są Ci znane. || Cet appareil est nouveau et attend votre approbation. Il ne reçoit aucune stratégie et ne peut pas être ouvert dans le navigateur tant que vous ne l'avez pas approuvé. Vérifiez que l'ID, le nom d'hôte et l'adresse vous sont connus. || Dieses Gerät ist neu und wartet auf Ihre Freigabe. Es erhält keine Richtlinie und lässt sich im Browser nicht öffnen, bis Sie es freigeben. Prüfen Sie, ob ID, Hostname und Adresse Ihnen bekannt sind. || Este dispositivo es nuevo y espera su aprobación. No recibe ninguna política y no se puede abrir en el navegador hasta que lo apruebe. Compruebe que el ID, el nombre de host y la dirección le resulten conocidos. || 该设备是新设备，正在等待您的批准。它没有任何策略，并且在您批准之前无法在浏览器中打开。检查 ID、主机名和地址是否是您认可的。
+The device was approved. || Urządzenie zostało zatwierdzone. || L'appareil a été approuvé. || Das Gerät wurde freigegeben. || El dispositivo fue aprobado. || 设备已获批准。
+The device was rejected. || Urządzenie zostało odrzucone. || L'appareil a été rejeté. || Das Gerät wurde abgelehnt. || El dispositivo fue rechazado. || 设备已被拒绝。
+Approved by an administrator || Zatwierdzone przez administratora || Approuvé par un administrateur || Von einem Administrator freigegeben || Aprobado por un administrador || 已被管理员批准
+Rejected by an administrator || Odrzucone przez administratora || Rejeté par un administrateur || Von einem Administrator abgelehnt || Rechazado por un administrador || 已被管理员拒绝
 
 # ---- web client: the bar's stream numbers and the chat window
-Codec || Kodek || Codec || Codec || Códec
-FPS || Kl./s || Images/s || Bilder/s || FPS
-Dropped || Pominięte || Perdues || Verworfen || Perdidos
-Client || Klient || Client || Client || Cliente
-Time connected || Czas połączenia || Durée de connexion || Verbindungsdauer || Tiempo conectado
-RustDesk version on the remote device || Wersja RustDesk na zdalnym urządzeniu || Version de RustDesk sur l'appareil distant || RustDesk-Version auf dem entfernten Gerät || Versión de RustDesk en el dispositivo remoto
-Hardware decoding || Dekodowanie sprzętowe || Décodage matériel || Hardware-Dekodierung || Decodificación por hardware
-Software decoding || Dekodowanie programowe || Décodage logiciel || Software-Dekodierung || Decodificación por software
-Minimize || Zminimalizuj || Réduire || Minimieren || Minimizar
-Restore || Przywróć || Restaurer || Wiederherstellen || Restaurar
-Minimize chat || Zminimalizuj czat || Réduire le chat || Chat minimieren || Minimizar el chat
-Restore chat || Przywróć czat || Restaurer le chat || Chat wiederherstellen || Restaurar el chat
-Close chat || Zamknij czat || Fermer le chat || Chat schließen || Cerrar el chat
-Click to minimize or restore || Kliknij, aby zminimalizować lub przywrócić || Cliquez pour réduire ou restaurer || Klicken zum Minimieren oder Wiederherstellen || Haga clic para minimizar o restaurar
-Latency || Opóźnienie || Latence || Latenz || Latencia
-Decode || Dekodowanie || Décodage || Dekodierung || Decodificación
-Round trip to the remote device, as it measures it || Czas podróży do zdalnego urządzenia, mierzony przez nie samo || Aller-retour vers l'appareil distant, tel qu'il le mesure || Umlaufzeit zum entfernten Gerät, von diesem gemessen || Ida y vuelta al dispositivo remoto, según lo mide él
-Time to decode a frame here || Czas dekodowania klatki tutaj || Temps de décodage d'une image ici || Dauer der Dekodierung eines Bildes hier || Tiempo para decodificar un fotograma aquí
-Keyboard || Klawiatura || Clavier || Tastatur || Teclado
-On-screen keyboard || Klawiatura ekranowa || Clavier à l'écran || Bildschirmtastatur || Teclado en pantalla
-Close keyboard || Zamknij klawiaturę || Fermer le clavier || Tastatur schließen || Cerrar el teclado
-Shortcuts || Skróty || Raccourcis || Tastenkürzel || Atajos
-This device does not permit keyboard input || To urządzenie nie zezwala na wprowadzanie z klawiatury || Cet appareil n'autorise pas la saisie au clavier || Dieses Gerät erlaubt keine Tastatureingabe || Este dispositivo no permite la entrada de teclado
-Secure attention: sign-in screen, Task Manager, lock || Sekwencja bezpieczeństwa: ekran logowania, Menedżer zadań, blokada || Séquence d'attention sécurisée : écran de connexion, Gestionnaire des tâches, verrouillage || Sicherheitsfolge: Anmeldebildschirm, Task-Manager, Sperren || Atención segura: pantalla de inicio de sesión, Administrador de tareas, bloqueo
-Task Manager || Menedżer zadań || Gestionnaire des tâches || Task-Manager || Administrador de tareas
-Switch window || Przełącz okno || Changer de fenêtre || Fenster wechseln || Cambiar de ventana
-Close the window || Zamknij okno || Fermer la fenêtre || Fenster schließen || Cerrar la ventana
-Show the desktop || Pokaż pulpit || Afficher le bureau || Desktop anzeigen || Mostrar el escritorio
-Run || Uruchom || Exécuter || Ausführen || Ejecutar
-Lock the remote screen || Zablokuj zdalny ekran || Verrouiller l'écran distant || Entfernten Bildschirm sperren || Bloquear la pantalla remota
-Paste || Wklej || Coller || Einfügen || Pegar
-Cut || Wytnij || Couper || Ausschneiden || Cortar
-Undo || Cofnij || Annuler || Rückgängig || Deshacer
-Select all || Zaznacz wszystko || Tout sélectionner || Alles auswählen || Seleccionar todo
-Backspace || Backspace || Retour arrière || Rücktaste || Retroceso
-Space || Spacja || Espace || Leertaste || Espacio
-Up || W górę || Haut || Nach oben || Arriba
-Down || W dół || Bas || Nach unten || Abajo
-Right || W prawo || Droite || Rechts || Derecha
-Type or paste text to send to the remote device as keystrokes || Wpisz lub wklej tekst, który zostanie wysłany do zdalnego urządzenia jako naciśnięcia klawiszy || Saisissez ou collez du texte à envoyer à l'appareil distant sous forme de frappes || Text eingeben oder einfügen, der als Tastenanschläge an das entfernte Gerät gesendet wird || Escriba o pegue texto para enviarlo al dispositivo remoto como pulsaciones de teclas
-Camera || Kamera || Caméra || Kamera || Cámara
-Record || Nagraj || Enregistrer || Aufnehmen || Grabar
-Stop || Zatrzymaj || Arrêter || Stopp || Detener
-Tools || Narzędzia || Outils || Werkzeuge || Herramientas
-Open a terminal on the remote device || Otwórz terminal na zdalnym urządzeniu || Ouvrir un terminal sur l'appareil distant || Terminal auf dem entfernten Gerät öffnen || Abrir un terminal en el dispositivo remoto
-View the remote device’s camera || Podgląd kamery zdalnego urządzenia || Voir la caméra de l'appareil distant || Kamera des entfernten Geräts anzeigen || Ver la cámara del dispositivo remoto
-Record this session to a file on this computer || Nagraj tę sesję do pliku na tym komputerze || Enregistrer cette session dans un fichier sur cet ordinateur || Diese Sitzung in einer Datei auf diesem Computer aufzeichnen || Grabar esta sesión en un archivo en este equipo
-Terminal is unavailable in view-only mode || Terminal jest niedostępny w trybie tylko do podglądu || Le terminal n'est pas disponible en mode lecture seule || Das Terminal ist im Nur-Ansicht-Modus nicht verfügbar || El terminal no está disponible en modo de solo lectura
-Stop recording and save the file || Zatrzymaj nagrywanie i zapisz plik || Arrêter l'enregistrement et sauvegarder le fichier || Aufnahme beenden und Datei speichern || Detener la grabación y guardar el archivo
-Recording is not permitted by this device || To urządzenie nie zezwala na nagrywanie || Cet appareil n'autorise pas l'enregistrement || Dieses Gerät erlaubt keine Aufzeichnung || Este dispositivo no permite la grabación
-Send my clipboard to the remote device || Wyślij mój schowek do zdalnego urządzenia || Envoyer mon presse-papiers à l'appareil distant || Meine Zwischenablage an das entfernte Gerät senden || Enviar mi portapapeles al dispositivo remoto
-Share clipboard text || Udostępniaj tekst schowka || Partager le texte du presse-papiers || Text der Zwischenablage teilen || Compartir el texto del portapapeles
-Copies the text on this computer’s clipboard to the remote device’s clipboard || Kopiuje tekst ze schowka tego komputera do schowka zdalnego urządzenia || Copie le texte du presse-papiers de cet ordinateur dans celui de l'appareil distant || Kopiert den Text der Zwischenablage dieses Computers in die Zwischenablage des entfernten Geräts || Copia el texto del portapapeles de este equipo al portapapeles del dispositivo remoto
-Off: nothing is copied between the two clipboards, in either direction || Wyłączone: nic nie jest kopiowane między schowkami, w żadną stronę || Désactivé : rien n'est copié entre les deux presse-papiers, dans aucun sens || Aus: Zwischen den beiden Zwischenablagen wird in keine Richtung etwas kopiert || Desactivado: no se copia nada entre los dos portapapeles, en ninguna dirección
-Text you copy on the remote device is placed on this computer’s clipboard by itself. To go the other way, use the button above. || Tekst skopiowany na zdalnym urządzeniu trafia do schowka tego komputera automatycznie. W drugą stronę użyj przycisku powyżej. || Le texte copié sur l'appareil distant arrive tout seul dans le presse-papiers de cet ordinateur. Pour l'autre sens, utilisez le bouton ci-dessus. || Text, den Sie auf dem entfernten Gerät kopieren, landet automatisch in der Zwischenablage dieses Computers. Für die andere Richtung nutzen Sie die Schaltfläche oben. || El texto que copia en el dispositivo remoto llega solo al portapapeles de este equipo. Para el sentido contrario, use el botón de arriba.
-Clipboard sharing is off for this session. || Udostępnianie schowka jest wyłączone w tej sesji. || Le partage du presse-papiers est désactivé pour cette session. || Die Freigabe der Zwischenablage ist für diese Sitzung aus. || El uso compartido del portapapeles está desactivado en esta sesión.
-Clipboard sharing on || Udostępnianie schowka włączone || Partage du presse-papiers activé || Zwischenablage-Freigabe an || Portapapeles compartido activado
-Clipboard sharing off || Udostępnianie schowka wyłączone || Partage du presse-papiers désactivé || Zwischenablage-Freigabe aus || Portapapeles compartido desactivado
-Type text || Wpisz tekst || Saisir du texte || Text eingeben || Escribir texto
-Close type window || Zamknij okno wpisywania || Fermer la fenêtre de saisie || Eingabefenster schließen || Cerrar la ventana de escritura
-Text to type on the remote device || Tekst do wpisania na zdalnym urządzeniu || Texte à saisir sur l'appareil distant || Auf dem entfernten Gerät einzugebender Text || Texto que escribir en el dispositivo remoto
-Write or paste the text here. It is typed as key presses, so it works where the clipboard does not: sign-in screens, password fields, remote sessions. || Wpisz lub wklej tekst tutaj. Jest wpisywany jako naciśnięcia klawiszy, więc działa tam, gdzie schowek nie działa: na ekranach logowania, w polach haseł, w sesjach zdalnych. || Écrivez ou collez le texte ici. Il est saisi sous forme de frappes, donc il fonctionne là où le presse-papiers ne fonctionne pas : écrans de connexion, champs de mot de passe, sessions distantes. || Text hier eingeben oder einfügen. Er wird als Tastenanschläge getippt und funktioniert daher auch dort, wo die Zwischenablage nicht geht: Anmeldebildschirme, Passwortfelder, Remote-Sitzungen. || Escriba o pegue aquí el texto. Se escribe como pulsaciones de teclas, así que funciona donde el portapapeles no: pantallas de inicio de sesión, campos de contraseña, sesiones remotas.
-Press Enter afterwards || Naciśnij Enter na końcu || Appuyer sur Entrée ensuite || Danach Enter drücken || Pulsar Intro después
-Speed || Szybkość || Vitesse || Geschwindigkeit || Velocidad
-Fast || Szybko || Rapide || Schnell || Rápida
-Normal || Normalnie || Normale || Normal || Normal
-Slow || Wolno || Lente || Langsam || Lenta
-Slow is for remote applications that lose keys || Wolno jest dla zdalnych aplikacji, które gubią klawisze || Lente convient aux applications distantes qui perdent des touches || Langsam ist für Remote-Anwendungen, die Tasten verlieren || Lenta es para aplicaciones remotas que pierden teclas
-Clear || Wyczyść || Effacer || Leeren || Borrar
-Type on remote device || Wpisz na zdalnym urządzeniu || Saisir sur l'appareil distant || Auf entferntem Gerät eingeben || Escribir en el dispositivo remoto
-Text typed on the remote device || Tekst wpisany na zdalnym urządzeniu || Texte saisi sur l'appareil distant || Text auf dem entfernten Gerät eingegeben || Texto escrito en el dispositivo remoto
-Typing stopped || Wpisywanie zatrzymane || Saisie interrompue || Eingabe gestoppt || Escritura detenida
-Remote device || Zdalne urządzenie || Appareil distant || Entferntes Gerät || Dispositivo remoto
-Frame rate || Liczba klatek na sekundę || Fréquence d'images || Bildrate || Velocidad de fotogramas
-Video codec || Kodek wideo || Codec vidéo || Video-Codec || Códec de vídeo
-Sound || Dźwięk || Son || Ton || Sonido
-Automatic || Automatycznie || Automatique || Automatisch || Automático
-Adapt the frame rate to the connection || Dostosuj liczbę klatek do połączenia || Adapter la fréquence d'images à la connexion || Bildrate an die Verbindung anpassen || Adaptar la velocidad de fotogramas a la conexión
-Maximum frame rate || Maksymalna liczba klatek na sekundę || Fréquence d'images maximale || Maximale Bildrate || Velocidad máxima de fotogramas
-Play the remote device’s sound || Odtwarzaj dźwięk zdalnego urządzenia || Lire le son de l'appareil distant || Ton des entfernten Geräts wiedergeben || Reproducir el sonido del dispositivo remoto
-Sharper at the same bitrate, but needs a decoder in this browser and on this computer’s graphics hardware || Ostrzejszy obraz przy tej samej przepływności, ale wymaga dekodera w tej przeglądarce i w sprzęcie graficznym tego komputera || Plus net à débit égal, mais nécessite un décodeur dans ce navigateur et dans le matériel graphique de cet ordinateur || Schärferes Bild bei gleicher Bitrate, benötigt aber einen Decoder in diesem Browser und in der Grafikhardware dieses Computers || Más nítido con la misma tasa de bits, pero necesita un decodificador en este navegador y en el hardware gráfico de este equipo
-Restart the remote device || Uruchom ponownie zdalne urządzenie || Redémarrer l'appareil distant || Entferntes Gerät neu starten || Reiniciar el dispositivo remoto
-Restarts the remote computer, then this page reconnects by itself || Uruchamia ponownie zdalny komputer, po czym ta strona łączy się ponownie sama || Redémarre l'ordinateur distant, puis cette page se reconnecte toute seule || Startet den entfernten Computer neu, danach verbindet sich diese Seite von selbst wieder || Reinicia el equipo remoto y esta página se vuelve a conectar sola
-Ask for administrator rights || Poproś o uprawnienia administratora || Demander les droits d'administrateur || Administratorrechte anfordern || Pedir derechos de administrador
-Asks the remote user to approve running RustDesk as administrator || Prosi zdalnego użytkownika o zatwierdzenie uruchomienia RustDesk jako administrator || Demande à l'utilisateur distant d'approuver l'exécution de RustDesk en tant qu'administrateur || Bittet den entfernten Benutzer, die Ausführung von RustDesk als Administrator zu bestätigen || Pide al usuario remoto que apruebe ejecutar RustDesk como administrador
-Privacy mode || Tryb prywatności || Mode confidentialité || Datenschutzmodus || Modo de privacidad
-Privacy mode (magnifier method) || Tryb prywatności (metoda lupy) || Mode confidentialité (méthode loupe) || Datenschutzmodus (Lupen-Methode) || Modo de privacidad (método de lupa)
-Privacy mode (virtual display method) || Tryb prywatności (metoda wirtualnego ekranu) || Mode confidentialité (méthode écran virtuel) || Datenschutzmodus (Methode mit virtuellem Bildschirm) || Modo de privacidad (método de pantalla virtual)
-Privacy mode (exclude-from-capture method) || Tryb prywatności (metoda wykluczenia z przechwytywania) || Mode confidentialité (méthode d'exclusion de la capture) || Datenschutzmodus (Methode „Von Aufnahme ausschließen“) || Modo de privacidad (método de excluir de la captura)
-Blanks the remote computer’s own display while you work, so nobody there can watch || Wygasza ekran zdalnego komputera na czas pracy, aby nikt tam nie mógł patrzeć || Éteint l'écran de l'ordinateur distant pendant que vous travaillez, pour que personne sur place ne puisse regarder || Schaltet den Bildschirm des entfernten Computers während Ihrer Arbeit dunkel, damit dort niemand zusehen kann || Apaga la pantalla del equipo remoto mientras trabaja, para que nadie allí pueda mirar
-Block the remote user’s keyboard and mouse || Zablokuj klawiaturę i mysz zdalnego użytkownika || Bloquer le clavier et la souris de l'utilisateur distant || Tastatur und Maus des entfernten Benutzers sperren || Bloquear el teclado y el ratón del usuario remoto
-The person at the remote computer cannot type or move the mouse while this is on || Osoba przy zdalnym komputerze nie może pisać ani ruszać myszą, dopóki ta opcja jest włączona || La personne devant l'ordinateur distant ne peut ni taper ni bouger la souris tant que c'est activé || Die Person am entfernten Computer kann weder tippen noch die Maus bewegen, solange dies aktiv ist || La persona del equipo remoto no puede escribir ni mover el ratón mientras esté activado
-Locks the remote computer now; its user has to sign in again || Blokuje zdalny komputer teraz; jego użytkownik musi zalogować się ponownie || Verrouille l'ordinateur distant maintenant ; son utilisateur doit se reconnecter || Sperrt den entfernten Computer sofort; der Benutzer muss sich neu anmelden || Bloquea ahora el equipo remoto; su usuario tendrá que volver a iniciar sesión
-Lock the screen when I disconnect || Zablokuj ekran po moim rozłączeniu || Verrouiller l'écran quand je me déconnecte || Bildschirm sperren, wenn ich die Verbindung trenne || Bloquear la pantalla cuando me desconecte
-Asks the remote computer to lock when this session ends (best effort; it does not confirm) || Prosi zdalny komputer o zablokowanie po zakończeniu sesji (w miarę możliwości; nie potwierdza) || Demande à l'ordinateur distant de se verrouiller à la fin de la session (au mieux ; sans confirmation) || Bittet den entfernten Computer, sich nach Ende der Sitzung zu sperren (nach Möglichkeit; ohne Bestätigung) || Pide al equipo remoto que se bloquee al terminar la sesión (en la medida de lo posible; no confirma)
-Refresh video || Odśwież obraz || Actualiser la vidéo || Video aktualisieren || Actualizar el vídeo
-Fullscreen || Pełny ekran || Plein écran || Vollbild || Pantalla completa
-Exit fullscreen || Zamknij pełny ekran || Quitter le plein écran || Vollbild beenden || Salir de pantalla completa
-Image quality || Jakość obrazu || Qualité de l'image || Bildqualität || Calidad de imagen
-Best || Najlepsza || Meilleure || Beste || La mejor
-Balanced || Zrównoważona || Équilibrée || Ausgewogen || Equilibrada
-Custom quality || Własna jakość || Qualité personnalisée || Eigene Qualität || Calidad personalizada
-Volume || Głośność || Volume || Lautstärke || Volumen
-Mute playback || Wycisz odtwarzanie || Couper la lecture || Wiedergabe stummschalten || Silenciar la reproducción
-Start remote audio || Uruchom dźwięk zdalny || Démarrer l'audio distant || Remote-Audio starten || Iniciar el audio remoto
-Remote audio ready || Dźwięk zdalny gotowy || Audio distant prêt || Remote-Audio bereit || Audio remoto listo
-Remote cursor || Kursor zdalny || Curseur distant || Entfernter Mauszeiger || Cursor remoto
-Show remote cursor || Pokaż kursor zdalny || Afficher le curseur distant || Entfernten Mauszeiger anzeigen || Mostrar el cursor remoto
-Follow remote cursor || Śledź kursor zdalny || Suivre le curseur distant || Entferntem Mauszeiger folgen || Seguir el cursor remoto
-Follow remote window focus || Śledź aktywne okno zdalne || Suivre la fenêtre active distante || Dem aktiven entfernten Fenster folgen || Seguir la ventana activa remota
-Enlarge remote cursor || Powiększ kursor zdalny || Agrandir le curseur distant || Entfernten Mauszeiger vergrößern || Agrandar el cursor remoto
-Select monitor || Wybierz monitor || Sélectionner l'écran || Monitor wählen || Seleccionar monitor
-Actual size || Rzeczywisty rozmiar || Taille réelle || Originalgröße || Tamaño real
-More options || Więcej opcji || Plus d'options || Weitere Optionen || Más opciones
-Touch || Dotyk || Tactile || Touch || Táctil
-Monitor || Monitor || Écran || Monitor || Monitor
-Scale mode || Tryb skalowania || Mode d'échelle || Skalierungsmodus || Modo de escala
-Block all input to the remote device || Zablokuj całe wejście do zdalnego urządzenia || Bloquer toute saisie vers l'appareil distant || Jede Eingabe an das entfernte Gerät blockieren || Bloquear toda la entrada al dispositivo remoto
-Save password on this device || Zapisz hasło na tym urządzeniu || Enregistrer le mot de passe sur cet appareil || Passwort auf diesem Gerät speichern || Guardar la contraseña en este dispositivo
-Keyboard layout || Układ klawiatury || Disposition du clavier || Tastaturlayout || Distribución del teclado
+Codec || Kodek || Codec || Codec || Códec || 编解码器
+FPS || Kl./s || Images/s || Bilder/s || FPS || FPS
+Dropped || Pominięte || Perdues || Verworfen || Perdidos || Dropped
+Client || Klient || Client || Client || Cliente || Client
+Time connected || Czas połączenia || Durée de connexion || Verbindungsdauer || Tiempo conectado || 连接时间
+RustDesk version on the remote device || Wersja RustDesk na zdalnym urządzeniu || Version de RustDesk sur l'appareil distant || RustDesk-Version auf dem entfernten Gerät || Versión de RustDesk en el dispositivo remoto || 远程设备上的 RustDesk 版本
+Hardware decoding || Dekodowanie sprzętowe || Décodage matériel || Hardware-Dekodierung || Decodificación por hardware || 硬件解码
+Software decoding || Dekodowanie programowe || Décodage logiciel || Software-Dekodierung || Decodificación por software || 软件解码
+Minimize || Zminimalizuj || Réduire || Minimieren || Minimizar || 最小化
+Restore || Przywróć || Restaurer || Wiederherstellen || Restaurar || 恢复
+Minimize chat || Zminimalizuj czat || Réduire le chat || Chat minimieren || Minimizar el chat || 最小化聊天
+Restore chat || Przywróć czat || Restaurer le chat || Chat wiederherstellen || Restaurar el chat || 恢复聊天
+Close chat || Zamknij czat || Fermer le chat || Chat schließen || Cerrar el chat || 关闭聊天
+Click to minimize or restore || Kliknij, aby zminimalizować lub przywrócić || Cliquez pour réduire ou restaurer || Klicken zum Minimieren oder Wiederherstellen || Haga clic para minimizar o restaurar || 单击以最小化或恢复
+Latency || Opóźnienie || Latence || Latenz || Latencia || 延迟
+Decode || Dekodowanie || Décodage || Dekodierung || Decodificación || 解码
+Round trip to the remote device, as it measures it || Czas podróży do zdalnego urządzenia, mierzony przez nie samo || Aller-retour vers l'appareil distant, tel qu'il le mesure || Umlaufzeit zum entfernten Gerät, von diesem gemessen || Ida y vuelta al dispositivo remoto, según lo mide él || 到远程设备的往返，因为它测量它
+Time to decode a frame here || Czas dekodowania klatki tutaj || Temps de décodage d'une image ici || Dauer der Dekodierung eines Bildes hier || Tiempo para decodificar un fotograma aquí || 在此处解码帧的时间
+Keyboard || Klawiatura || Clavier || Tastatur || Teclado || 键盘
+On-screen keyboard || Klawiatura ekranowa || Clavier à l'écran || Bildschirmtastatur || Teclado en pantalla || 屏幕键盘
+Close keyboard || Zamknij klawiaturę || Fermer le clavier || Tastatur schließen || Cerrar el teclado || 关闭键盘
+Shortcuts || Skróty || Raccourcis || Tastenkürzel || Atajos || 快捷方式
+This device does not permit keyboard input || To urządzenie nie zezwala na wprowadzanie z klawiatury || Cet appareil n'autorise pas la saisie au clavier || Dieses Gerät erlaubt keine Tastatureingabe || Este dispositivo no permite la entrada de teclado || 此设备不允许键盘输入
+Secure attention: sign-in screen, Task Manager, lock || Sekwencja bezpieczeństwa: ekran logowania, Menedżer zadań, blokada || Séquence d'attention sécurisée : écran de connexion, Gestionnaire des tâches, verrouillage || Sicherheitsfolge: Anmeldebildschirm, Task-Manager, Sperren || Atención segura: pantalla de inicio de sesión, Administrador de tareas, bloqueo || 安全注意：登录屏幕、任务管理器、锁定
+Task Manager || Menedżer zadań || Gestionnaire des tâches || Task-Manager || Administrador de tareas || 任务管理器
+Switch window || Przełącz okno || Changer de fenêtre || Fenster wechseln || Cambiar de ventana || 切换窗口
+Close the window || Zamknij okno || Fermer la fenêtre || Fenster schließen || Cerrar la ventana || 关闭窗口
+Show the desktop || Pokaż pulpit || Afficher le bureau || Desktop anzeigen || Mostrar el escritorio || 显示桌面
+Run || Uruchom || Exécuter || Ausführen || Ejecutar || 运行
+Lock the remote screen || Zablokuj zdalny ekran || Verrouiller l'écran distant || Entfernten Bildschirm sperren || Bloquear la pantalla remota || 锁定远程屏幕
+Paste || Wklej || Coller || Einfügen || Pegar || 粘贴
+Cut || Wytnij || Couper || Ausschneiden || Cortar || 剪切
+Undo || Cofnij || Annuler || Rückgängig || Deshacer || 撤消
+Select all || Zaznacz wszystko || Tout sélectionner || Alles auswählen || Seleccionar todo || 全选
+Backspace || Backspace || Retour arrière || Rücktaste || Retroceso || 退格键
+Space || Spacja || Espace || Leertaste || Espacio || Space
+Up || W górę || Haut || Nach oben || Arriba || Up
+Down || W dół || Bas || Nach unten || Abajo || Down
+Right || W prawo || Droite || Rechts || Derecha || Right
+Type or paste text to send to the remote device as keystrokes || Wpisz lub wklej tekst, który zostanie wysłany do zdalnego urządzenia jako naciśnięcia klawiszy || Saisissez ou collez du texte à envoyer à l'appareil distant sous forme de frappes || Text eingeben oder einfügen, der als Tastenanschläge an das entfernte Gerät gesendet wird || Escriba o pegue texto para enviarlo al dispositivo remoto como pulsaciones de teclas || 键入或粘贴文本以作为击键发送到远程设备
+Camera || Kamera || Caméra || Kamera || Cámara || 相机
+Record || Nagraj || Enregistrer || Aufnehmen || Grabar || 记录
+Stop || Zatrzymaj || Arrêter || Stopp || Detener || 停止
+Tools || Narzędzia || Outils || Werkzeuge || Herramientas || 工具
+Open a terminal on the remote device || Otwórz terminal na zdalnym urządzeniu || Ouvrir un terminal sur l'appareil distant || Terminal auf dem entfernten Gerät öffnen || Abrir un terminal en el dispositivo remoto || 在远程设备上打开终端
+View the remote device’s camera || Podgląd kamery zdalnego urządzenia || Voir la caméra de l'appareil distant || Kamera des entfernten Geräts anzeigen || Ver la cámara del dispositivo remoto || 查看远程设备的摄像头
+Record this session to a file on this computer || Nagraj tę sesję do pliku na tym komputerze || Enregistrer cette session dans un fichier sur cet ordinateur || Diese Sitzung in einer Datei auf diesem Computer aufzeichnen || Grabar esta sesión en un archivo en este equipo || 将此会话录制到此计算机上的文件
+Terminal is unavailable in view-only mode || Terminal jest niedostępny w trybie tylko do podglądu || Le terminal n'est pas disponible en mode lecture seule || Das Terminal ist im Nur-Ansicht-Modus nicht verfügbar || El terminal no está disponible en modo de solo lectura || 终端在仅查看模式下不可用
+Stop recording and save the file || Zatrzymaj nagrywanie i zapisz plik || Arrêter l'enregistrement et sauvegarder le fichier || Aufnahme beenden und Datei speichern || Detener la grabación y guardar el archivo || 停止录制并保存文件
+Recording is not permitted by this device || To urządzenie nie zezwala na nagrywanie || Cet appareil n'autorise pas l'enregistrement || Dieses Gerät erlaubt keine Aufzeichnung || Este dispositivo no permite la grabación || 此设备不允许录制
+Send my clipboard to the remote device || Wyślij mój schowek do zdalnego urządzenia || Envoyer mon presse-papiers à l'appareil distant || Meine Zwischenablage an das entfernte Gerät senden || Enviar mi portapapeles al dispositivo remoto || 将我的剪贴板发送到远程设备
+Share clipboard text || Udostępniaj tekst schowka || Partager le texte du presse-papiers || Text der Zwischenablage teilen || Compartir el texto del portapapeles || 共享剪贴板文本
+Copies the text on this computer’s clipboard to the remote device’s clipboard || Kopiuje tekst ze schowka tego komputera do schowka zdalnego urządzenia || Copie le texte du presse-papiers de cet ordinateur dans celui de l'appareil distant || Kopiert den Text der Zwischenablage dieses Computers in die Zwischenablage des entfernten Geräts || Copia el texto del portapapeles de este equipo al portapapeles del dispositivo remoto || 将本计算机剪贴板上的文本复制到远程设备的剪贴板
+Off: nothing is copied between the two clipboards, in either direction || Wyłączone: nic nie jest kopiowane między schowkami, w żadną stronę || Désactivé : rien n'est copié entre les deux presse-papiers, dans aucun sens || Aus: Zwischen den beiden Zwischenablagen wird in keine Richtung etwas kopiert || Desactivado: no se copia nada entre los dos portapapeles, en ninguna dirección || 关闭：两个剪贴板之间不会复制任何内容，无论哪个方向
+Text you copy on the remote device is placed on this computer’s clipboard by itself. To go the other way, use the button above. || Tekst skopiowany na zdalnym urządzeniu trafia do schowka tego komputera automatycznie. W drugą stronę użyj przycisku powyżej. || Le texte copié sur l'appareil distant arrive tout seul dans le presse-papiers de cet ordinateur. Pour l'autre sens, utilisez le bouton ci-dessus. || Text, den Sie auf dem entfernten Gerät kopieren, landet automatisch in der Zwischenablage dieses Computers. Für die andere Richtung nutzen Sie die Schaltfläche oben. || El texto que copia en el dispositivo remoto llega solo al portapapeles de este equipo. Para el sentido contrario, use el botón de arriba. || 您在远程设备上复制的文本都会自行放置到此计算机的剪贴板上。要采用其他方式，请使用上面的按钮。
+Clipboard sharing is off for this session. || Udostępnianie schowka jest wyłączone w tej sesji. || Le partage du presse-papiers est désactivé pour cette session. || Die Freigabe der Zwischenablage ist für diese Sitzung aus. || El uso compartido del portapapeles está desactivado en esta sesión. || 此会话的剪贴板共享已关闭。
+Clipboard sharing on || Udostępnianie schowka włączone || Partage du presse-papiers activé || Zwischenablage-Freigabe an || Portapapeles compartido activado || 剪贴板共享开启
+Clipboard sharing off || Udostępnianie schowka wyłączone || Partage du presse-papiers désactivé || Zwischenablage-Freigabe aus || Portapapeles compartido desactivado || 剪贴板共享关闭
+Type text || Wpisz tekst || Saisir du texte || Text eingeben || Escribir texto || 键入文本
+Close type window || Zamknij okno wpisywania || Fermer la fenêtre de saisie || Eingabefenster schließen || Cerrar la ventana de escritura || 关闭类型窗口
+Text to type on the remote device || Tekst do wpisania na zdalnym urządzeniu || Texte à saisir sur l'appareil distant || Auf dem entfernten Gerät einzugebender Text || Texto que escribir en el dispositivo remoto || 要在远程设备上输入的文本
+Write or paste the text here. It is typed as key presses, so it works where the clipboard does not: sign-in screens, password fields, remote sessions. || Wpisz lub wklej tekst tutaj. Jest wpisywany jako naciśnięcia klawiszy, więc działa tam, gdzie schowek nie działa: na ekranach logowania, w polach haseł, w sesjach zdalnych. || Écrivez ou collez le texte ici. Il est saisi sous forme de frappes, donc il fonctionne là où le presse-papiers ne fonctionne pas : écrans de connexion, champs de mot de passe, sessions distantes. || Text hier eingeben oder einfügen. Er wird als Tastenanschläge getippt und funktioniert daher auch dort, wo die Zwischenablage nicht geht: Anmeldebildschirme, Passwortfelder, Remote-Sitzungen. || Escriba o pegue aquí el texto. Se escribe como pulsaciones de teclas, así que funciona donde el portapapeles no: pantallas de inicio de sesión, campos de contraseña, sesiones remotas. || 在此处写入或粘贴文本。它以按键方式输入，因此它可以在剪贴板无法工作的地方工作：登录屏幕、密码字段、远程会话。
+Press Enter afterwards || Naciśnij Enter na końcu || Appuyer sur Entrée ensuite || Danach Enter drücken || Pulsar Intro después || 随后按 Enter
+Speed || Szybkość || Vitesse || Geschwindigkeit || Velocidad || Speed
+Fast || Szybko || Rapide || Schnell || Rápida || Fast
+Normal || Normalnie || Normale || Normal || Normal || Normal
+Slow || Wolno || Lente || Langsam || Lenta || Slow
+Slow is for remote applications that lose keys || Wolno jest dla zdalnych aplikacji, które gubią klawisze || Lente convient aux applications distantes qui perdent des touches || Langsam ist für Remote-Anwendungen, die Tasten verlieren || Lenta es para aplicaciones remotas que pierden teclas || Slow 适用于丢失密钥的远程应用程序
+Clear || Wyczyść || Effacer || Leeren || Borrar || Clear
+Type on remote device || Wpisz na zdalnym urządzeniu || Saisir sur l'appareil distant || Auf entferntem Gerät eingeben || Escribir en el dispositivo remoto || 在远程设备上键入
+Text typed on the remote device || Tekst wpisany na zdalnym urządzeniu || Texte saisi sur l'appareil distant || Text auf dem entfernten Gerät eingegeben || Texto escrito en el dispositivo remoto || 在远程设备上键入的文本
+Typing stopped || Wpisywanie zatrzymane || Saisie interrompue || Eingabe gestoppt || Escritura detenida || 打字已停止
+Remote device || Zdalne urządzenie || Appareil distant || Entferntes Gerät || Dispositivo remoto || 远程设备
+Frame rate || Liczba klatek na sekundę || Fréquence d'images || Bildrate || Velocidad de fotogramas || 帧速率
+Video codec || Kodek wideo || Codec vidéo || Video-Codec || Códec de vídeo || 视频编解码器
+Sound || Dźwięk || Son || Ton || Sonido || 声音
+Automatic || Automatycznie || Automatique || Automatisch || Automático || 自动
+Adapt the frame rate to the connection || Dostosuj liczbę klatek do połączenia || Adapter la fréquence d'images à la connexion || Bildrate an die Verbindung anpassen || Adaptar la velocidad de fotogramas a la conexión || 使帧速率适应连接
+Maximum frame rate || Maksymalna liczba klatek na sekundę || Fréquence d'images maximale || Maximale Bildrate || Velocidad máxima de fotogramas || 最大帧速率
+Play the remote device’s sound || Odtwarzaj dźwięk zdalnego urządzenia || Lire le son de l'appareil distant || Ton des entfernten Geräts wiedergeben || Reproducir el sonido del dispositivo remoto || 播放远程设备的声音
+Sharper at the same bitrate, but needs a decoder in this browser and on this computer’s graphics hardware || Ostrzejszy obraz przy tej samej przepływności, ale wymaga dekodera w tej przeglądarce i w sprzęcie graficznym tego komputera || Plus net à débit égal, mais nécessite un décodeur dans ce navigateur et dans le matériel graphique de cet ordinateur || Schärferes Bild bei gleicher Bitrate, benötigt aber einen Decoder in diesem Browser und in der Grafikhardware dieses Computers || Más nítido con la misma tasa de bits, pero necesita un decodificador en este navegador y en el hardware gráfico de este equipo || 在相同比特率下更清晰，但需要在该浏览器和该计算机的图形硬件上有解码器
+Restart the remote device || Uruchom ponownie zdalne urządzenie || Redémarrer l'appareil distant || Entferntes Gerät neu starten || Reiniciar el dispositivo remoto || 重新启动远程设备
+Restarts the remote computer, then this page reconnects by itself || Uruchamia ponownie zdalny komputer, po czym ta strona łączy się ponownie sama || Redémarre l'ordinateur distant, puis cette page se reconnecte toute seule || Startet den entfernten Computer neu, danach verbindet sich diese Seite von selbst wieder || Reinicia el equipo remoto y esta página se vuelve a conectar sola || 重新启动远程计算机，然后该页面自行重新连接
+Ask for administrator rights || Poproś o uprawnienia administratora || Demander les droits d'administrateur || Administratorrechte anfordern || Pedir derechos de administrador || 请求管理员权限
+Asks the remote user to approve running RustDesk as administrator || Prosi zdalnego użytkownika o zatwierdzenie uruchomienia RustDesk jako administrator || Demande à l'utilisateur distant d'approuver l'exécution de RustDesk en tant qu'administrateur || Bittet den entfernten Benutzer, die Ausführung von RustDesk als Administrator zu bestätigen || Pide al usuario remoto que apruebe ejecutar RustDesk como administrador || 请求远程用户批准以管理员身份运行RustDesk
+Privacy mode || Tryb prywatności || Mode confidentialité || Datenschutzmodus || Modo de privacidad || 隐私模式
+Privacy mode (magnifier method) || Tryb prywatności (metoda lupy) || Mode confidentialité (méthode loupe) || Datenschutzmodus (Lupen-Methode) || Modo de privacidad (método de lupa) || 隐私模式（放大镜方法）
+Privacy mode (virtual display method) || Tryb prywatności (metoda wirtualnego ekranu) || Mode confidentialité (méthode écran virtuel) || Datenschutzmodus (Methode mit virtuellem Bildschirm) || Modo de privacidad (método de pantalla virtual) || 隐私模式（虚拟显示方法）
+Privacy mode (exclude-from-capture method) || Tryb prywatności (metoda wykluczenia z przechwytywania) || Mode confidentialité (méthode d'exclusion de la capture) || Datenschutzmodus (Methode „Von Aufnahme ausschließen“) || Modo de privacidad (método de excluir de la captura) || 隐私模式（从捕获中排除方法）
+Blanks the remote computer’s own display while you work, so nobody there can watch || Wygasza ekran zdalnego komputera na czas pracy, aby nikt tam nie mógł patrzeć || Éteint l'écran de l'ordinateur distant pendant que vous travaillez, pour que personne sur place ne puisse regarder || Schaltet den Bildschirm des entfernten Computers während Ihrer Arbeit dunkel, damit dort niemand zusehen kann || Apaga la pantalla del equipo remoto mientras trabaja, para que nadie allí pueda mirar || 在您工作时遮蔽远程计算机自己的显示，因此那里没有人可以观看
+Block the remote user’s keyboard and mouse || Zablokuj klawiaturę i mysz zdalnego użytkownika || Bloquer le clavier et la souris de l'utilisateur distant || Tastatur und Maus des entfernten Benutzers sperren || Bloquear el teclado y el ratón del usuario remoto || 阻止远程用户的键盘和鼠标
+The person at the remote computer cannot type or move the mouse while this is on || Osoba przy zdalnym komputerze nie może pisać ani ruszać myszą, dopóki ta opcja jest włączona || La personne devant l'ordinateur distant ne peut ni taper ni bouger la souris tant que c'est activé || Die Person am entfernten Computer kann weder tippen noch die Maus bewegen, solange dies aktiv ist || La persona del equipo remoto no puede escribir ni mover el ratón mientras esté activado || 启用此功能时，远程计算机上的人员无法键入或移动鼠标
+Locks the remote computer now; its user has to sign in again || Blokuje zdalny komputer teraz; jego użytkownik musi zalogować się ponownie || Verrouille l'ordinateur distant maintenant ; son utilisateur doit se reconnecter || Sperrt den entfernten Computer sofort; der Benutzer muss sich neu anmelden || Bloquea ahora el equipo remoto; su usuario tendrá que volver a iniciar sesión || 现在锁定远程计算机；它的用户必须再次登录
+Lock the screen when I disconnect || Zablokuj ekran po moim rozłączeniu || Verrouiller l'écran quand je me déconnecte || Bildschirm sperren, wenn ich die Verbindung trenne || Bloquear la pantalla cuando me desconecte || 当我断开连接时锁定屏幕
+Asks the remote computer to lock when this session ends (best effort; it does not confirm) || Prosi zdalny komputer o zablokowanie po zakończeniu sesji (w miarę możliwości; nie potwierdza) || Demande à l'ordinateur distant de se verrouiller à la fin de la session (au mieux ; sans confirmation) || Bittet den entfernten Computer, sich nach Ende der Sitzung zu sperren (nach Möglichkeit; ohne Bestätigung) || Pide al equipo remoto que se bloquee al terminar la sesión (en la medida de lo posible; no confirma) || 要求远程计算机在此会话结束时锁定（尽力而为；它不确认）
+Refresh video || Odśwież obraz || Actualiser la vidéo || Video aktualisieren || Actualizar el vídeo || 刷新视频
+Fullscreen || Pełny ekran || Plein écran || Vollbild || Pantalla completa || 全屏
+Exit fullscreen || Zamknij pełny ekran || Quitter le plein écran || Vollbild beenden || Salir de pantalla completa || 退出全屏
+Image quality || Jakość obrazu || Qualité de l'image || Bildqualität || Calidad de imagen || 图像质量
+Best || Najlepsza || Meilleure || Beste || La mejor || 最佳
+Balanced || Zrównoważona || Équilibrée || Ausgewogen || Equilibrada || 平衡
+Custom quality || Własna jakość || Qualité personnalisée || Eigene Qualität || Calidad personalizada || 自定义质量
+Volume || Głośność || Volume || Lautstärke || Volumen || 音量
+Mute playback || Wycisz odtwarzanie || Couper la lecture || Wiedergabe stummschalten || Silenciar la reproducción || 静音播放
+Start remote audio || Uruchom dźwięk zdalny || Démarrer l'audio distant || Remote-Audio starten || Iniciar el audio remoto || 启动远程音频
+Remote audio ready || Dźwięk zdalny gotowy || Audio distant prêt || Remote-Audio bereit || Audio remoto listo || 远程音频就绪
+Remote cursor || Kursor zdalny || Curseur distant || Entfernter Mauszeiger || Cursor remoto || 远程光标
+Show remote cursor || Pokaż kursor zdalny || Afficher le curseur distant || Entfernten Mauszeiger anzeigen || Mostrar el cursor remoto || 显示远程光标
+Follow remote cursor || Śledź kursor zdalny || Suivre le curseur distant || Entferntem Mauszeiger folgen || Seguir el cursor remoto || 跟随远程光标
+Follow remote window focus || Śledź aktywne okno zdalne || Suivre la fenêtre active distante || Dem aktiven entfernten Fenster folgen || Seguir la ventana activa remota || 跟随远程窗口焦点
+Enlarge remote cursor || Powiększ kursor zdalny || Agrandir le curseur distant || Entfernten Mauszeiger vergrößern || Agrandar el cursor remoto || 放大远程光标
+Select monitor || Wybierz monitor || Sélectionner l'écran || Monitor wählen || Seleccionar monitor || 选择显示器
+Actual size || Rzeczywisty rozmiar || Taille réelle || Originalgröße || Tamaño real || 实际尺寸
+More options || Więcej opcji || Plus d'options || Weitere Optionen || Más opciones || 更多选项
+Touch || Dotyk || Tactile || Touch || Táctil || 触摸
+Monitor || Monitor || Écran || Monitor || Monitor || 监视器
+Scale mode || Tryb skalowania || Mode d'échelle || Skalierungsmodus || Modo de escala || 缩放模式
+Block all input to the remote device || Zablokuj całe wejście do zdalnego urządzenia || Bloquer toute saisie vers l'appareil distant || Jede Eingabe an das entfernte Gerät blockieren || Bloquear toda la entrada al dispositivo remoto || 阻止远程设备的所有输入
+Save password on this device || Zapisz hasło na tym urządzeniu || Enregistrer le mot de passe sur cet appareil || Passwort auf diesem Gerät speichern || Guardar la contraseña en este dispositivo || 在此设备上保存密码
+Keyboard layout || Układ klawiatury || Disposition du clavier || Tastaturlayout || Distribución del teclado || 键盘布局

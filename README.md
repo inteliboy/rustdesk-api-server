@@ -279,7 +279,7 @@ Phase 3. LDAP sign-in and webhook notifications are not implemented.
   password) - see Windows installer
 - A **Settings** page that lists every option set with an environment variable and whether it is on or off, with
   secrets reported only as set or not - see Configuration
-- WebUI in English, Polish, French, German and Spanish - see Languages below
+- WebUI in English, Polish, French, German, Spanish and Simplified Chinese - see Languages below
 - Runs natively on Windows/Linux/macOS, or via Docker
 - Alembic database migrations
 
@@ -1065,7 +1065,7 @@ carry no version or source text; its source, licence and origin are in [`webclie
 
 ## Languages
 
-The WebUI comes in English, Polish, French, German and Spanish. It starts in the first of those your browser asks for
+The WebUI comes in English, Polish, French, German, Spanish and Simplified Chinese. It starts in the first of those your browser asks for
 and remembers a choice made under **Appearance** (a cookie, per browser, like the theme). English is the source
 text; the other languages are catalogs (`frontend/i18n/*.txt`, one line per phrase) that `scripts/build_i18n.py`
 turns into `static/i18n/<lang>.js`, and a small script (`static/js/i18n.js`) translates what is on the page, including

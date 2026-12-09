@@ -22,7 +22,7 @@ WEB_DIR = Path(__file__).resolve().parent
 
 # The WebUI's languages: English is the source text, the others are catalogs in
 # static/i18n (built from i18n/catalog.tsv by scripts/build_i18n.py).
-SUPPORTED_LANGUAGES = ("en", "pl", "fr", "de", "es")
+SUPPORTED_LANGUAGES = ("en", "pl", "fr", "de", "es", "zh")
 LANGUAGE_COOKIE = "rd_lang"
 
 

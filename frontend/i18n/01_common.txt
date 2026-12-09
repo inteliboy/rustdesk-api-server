@@ -1,144 +1,144 @@
-# English || Polish || French || German || Spanish
+# English || Polish || French || German || Spanish || Simplified Chinese
 # One entry per line, fields separated by " || ". {1}, {2}... stand for values put in at run time.
 # Keys are the English text exactly as it appears on the page (whitespace collapsed).
 
 # ---- shell and navigation
-Log out || Wyloguj || Se déconnecter || Abmelden || Cerrar sesión
-Dashboard || Pulpit || Tableau de bord || Übersicht || Panel
-Devices || Urządzenia || Appareils || Geräte || Dispositivos
-Groups || Grupy || Groupes || Gruppen || Grupos
-Tags || Tagi || Étiquettes || Tags || Etiquetas
-Address Book || Książka adresowa || Carnet d'adresses || Adressbuch || Libreta de direcciones
-Logs || Dzienniki || Journaux || Protokolle || Registros
-Strategies || Strategie || Stratégies || Strategien || Estrategias
-Users || Użytkownicy || Utilisateurs || Benutzer || Usuarios
-Deploy || Wdrożenie || Déploiement || Bereitstellung || Despliegue
-Settings || Ustawienia || Paramètres || Einstellungen || Ajustes
-Security || Bezpieczeństwo || Sécurité || Sicherheit || Seguridad
-Language || Język || Langue || Sprache || Idioma
-Appearance || Wygląd || Apparence || Darstellung || Apariencia
-Theme || Motyw || Thème || Design || Tema
-Accent color || Kolor akcentu || Couleur d'accent || Akzentfarbe || Color de énfasis
-Menu || Menu || Menu || Menü || Menú
-Top || Góra || Haut || Oben || Arriba
-Left || Lewa strona || Gauche || Links || Izquierda
-Collapse || Zwiń || Réduire || Einklappen || Contraer
-Collapse the menu || Zwiń menu || Réduire le menu || Menü einklappen || Contraer el menú
-Expand the menu || Rozwiń menu || Développer le menu || Menü ausklappen || Expandir el menú
-{1} accent || akcent: {1} || accent {1} || Akzent {1} || énfasis {1}
-(admin) || (administrator) || (administrateur) || (Administrator) || (administrador)
-Open your user record || Otwórz swój rekord użytkownika || Ouvrir votre fiche utilisateur || Ihren Benutzereintrag öffnen || Abrir su registro de usuario
-Your account and password || Twoje konto i hasło || Votre compte et mot de passe || Ihr Konto und Passwort || Su cuenta y contraseña
-Loading... || Ładowanie... || Chargement... || Wird geladen... || Cargando...
+Log out || Wyloguj || Se déconnecter || Abmelden || Cerrar sesión || 注销
+Dashboard || Pulpit || Tableau de bord || Übersicht || Panel || 仪表板
+Devices || Urządzenia || Appareils || Geräte || Dispositivos || 设备
+Groups || Grupy || Groupes || Gruppen || Grupos || 组
+Tags || Tagi || Étiquettes || Tags || Etiquetas || 标签
+Address Book || Książka adresowa || Carnet d'adresses || Adressbuch || Libreta de direcciones || 地址簿
+Logs || Dzienniki || Journaux || Protokolle || Registros || 日志
+Strategies || Strategie || Stratégies || Strategien || Estrategias || 策略
+Users || Użytkownicy || Utilisateurs || Benutzer || Usuarios || 用户
+Deploy || Wdrożenie || Déploiement || Bereitstellung || Despliegue || 部署
+Settings || Ustawienia || Paramètres || Einstellungen || Ajustes || 设置
+Security || Bezpieczeństwo || Sécurité || Sicherheit || Seguridad || 安全
+Language || Język || Langue || Sprache || Idioma || 语言
+Appearance || Wygląd || Apparence || Darstellung || Apariencia || 外观
+Theme || Motyw || Thème || Design || Tema || 主题
+Accent color || Kolor akcentu || Couleur d'accent || Akzentfarbe || Color de énfasis || 强调色
+Menu || Menu || Menu || Menü || Menú || 菜单
+Top || Góra || Haut || Oben || Arriba || 顶部
+Left || Lewa strona || Gauche || Links || Izquierda || 左
+Collapse || Zwiń || Réduire || Einklappen || Contraer || 折叠
+Collapse the menu || Zwiń menu || Réduire le menu || Menü einklappen || Contraer el menú || 折叠菜单
+Expand the menu || Rozwiń menu || Développer le menu || Menü ausklappen || Expandir el menú || 展开菜单
+{1} accent || akcent: {1} || accent {1} || Akzent {1} || énfasis {1} || {1} 重音
+(admin) || (administrator) || (administrateur) || (Administrator) || (administrador) || (admin)
+Open your user record || Otwórz swój rekord użytkownika || Ouvrir votre fiche utilisateur || Ihren Benutzereintrag öffnen || Abrir su registro de usuario || 打开您的用户记录
+Your account and password || Twoje konto i hasło || Votre compte et mot de passe || Ihr Konto und Passwort || Su cuenta y contraseña || 您的帐户和密码
+Loading... || Ładowanie... || Chargement... || Wird geladen... || Cargando... || 正在加载...
 
 # ---- generic buttons and words
-Save || Zapisz || Enregistrer || Speichern || Guardar
-Cancel || Anuluj || Annuler || Abbrechen || Cancelar
-Create || Utwórz || Créer || Erstellen || Crear
-Delete || Usuń || Supprimer || Löschen || Eliminar
-Edit || Edytuj || Modifier || Bearbeiten || Editar
-Close || Zamknij || Fermer || Schließen || Cerrar
-Copy || Kopiuj || Copier || Kopieren || Copiar
-Refresh || Odśwież || Actualiser || Aktualisieren || Actualizar
-Apply || Zastosuj || Appliquer || Anwenden || Aplicar
-Remove || Usuń || Retirer || Entfernen || Quitar
-Revoke || Unieważnij || Révoquer || Widerrufen || Revocar
-Share || Udostępnij || Partager || Teilen || Compartir
-Back || Wstecz || Retour || Zurück || Atrás
-Previous || Poprzednia || Précédent || Zurück || Anterior
-Next || Następna || Suivant || Weiter || Siguiente
-Import || Importuj || Importer || Importieren || Importar
-Import… || Importuj… || Importer… || Importieren… || Importar…
-Export CSV || Eksportuj CSV || Exporter en CSV || CSV exportieren || Exportar CSV
-Export JSON || Eksportuj JSON || Exporter en JSON || JSON exportieren || Exportar JSON
-Name || Nazwa || Nom || Name || Nombre
-Description || Opis || Description || Beschreibung || Descripción
-Description (optional) || Opis (opcjonalnie) || Description (facultative) || Beschreibung (optional) || Descripción (opcional)
-Email || E-mail || E-mail || E-Mail || Correo electrónico
-Email (optional) || E-mail (opcjonalnie) || E-mail (facultatif) || E-Mail (optional) || Correo electrónico (opcional)
-Username || Nazwa użytkownika || Nom d'utilisateur || Benutzername || Nombre de usuario
-Password || Hasło || Mot de passe || Passwort || Contraseña
-Status || Stan || Statut || Status || Estado
-Online || Online || En ligne || Online || En línea
-Offline || Offline || Hors ligne || Offline || Sin conexión
-Active || Aktywne || Actif || Aktiv || Activo
-Disabled || Wyłączone || Désactivé || Deaktiviert || Desactivado
-On || Włączone || Activé || Ein || Activado
-Off || Wyłączone || Désactivé || Aus || Desactivado
-Yes || Tak || Oui || Ja || Sí
-No || Nie || Non || Nein || No
-None || Brak || Aucun || Keine || Ninguno
-Never || Nigdy || Jamais || Nie || Nunca
-Unknown || Nieznane || Inconnu || Unbekannt || Desconocido
-Someone || Ktoś || Quelqu'un || Jemand || Alguien
-Note || Notatka || Note || Notiz || Nota
-Note (optional) || Notatka (opcjonalnie) || Note (facultative) || Notiz (optional) || Nota (opcional)
-Details || Szczegóły || Détails || Details || Detalles
-Time || Czas || Heure || Zeit || Hora
-Type || Typ || Type || Typ || Tipo
-Version || Wersja || Version || Version || Versión
-Created || Utworzono || Créé || Erstellt || Creado
-Expires || Wygasa || Expire || Läuft ab || Caduca
-Label || Etykieta || Libellé || Bezeichnung || Etiqueta
-Owner || Właściciel || Propriétaire || Besitzer || Propietario
-Group || Grupa || Groupe || Gruppe || Grupo
-Tag || Tag || Étiquette || Tag || Etiqueta
-Strategy || Strategia || Stratégie || Strategie || Estrategia
-Default || Domyślna || Par défaut || Standard || Predeterminada
-Archive || Archiwizuj || Archiver || Archivieren || Archivar
-Archived || Zarchiwizowane || Archivé || Archiviert || Archivado
-Outdated || Nieaktualny || Obsolète || Veraltet || Desactualizado
-Review || Do sprawdzenia || À examiner || Prüfen || Revisar
-Saved. || Zapisano. || Enregistré. || Gespeichert. || Guardado.
-Copied. || Skopiowano. || Copié. || Kopiert. || Copiado.
-Request failed ({1}) || Żądanie nie powiodło się ({1}) || La requête a échoué ({1}) || Anfrage fehlgeschlagen ({1}) || La solicitud falló ({1})
-Administrator access is required to view this page. || Ta strona wymaga uprawnień administratora. || Cette page nécessite les droits d'administrateur. || Für diese Seite sind Administratorrechte erforderlich. || Esta página requiere permisos de administrador.
-Administrator || Administrator || Administrateur || Administrator || Administrador
-Read only || Tylko odczyt || Lecture seule || Nur Lesen || Solo lectura
-Read / write || Odczyt i zapis || Lecture / écriture || Lesen / Schreiben || Lectura / escritura
-Full control || Pełna kontrola || Contrôle total || Vollzugriff || Control total
-Unknown access || Nieznany dostęp || Accès inconnu || Unbekannter Zugriff || Acceso desconocido
-Access || Dostęp || Accès || Zugriff || Acceso
-View || Podgląd || Consulter || Ansehen || Ver
-Control || Sterowanie || Contrôler || Steuern || Controlar
+Save || Zapisz || Enregistrer || Speichern || Guardar || 保存
+Cancel || Anuluj || Annuler || Abbrechen || Cancelar || 取消
+Create || Utwórz || Créer || Erstellen || Crear || 创建
+Delete || Usuń || Supprimer || Löschen || Eliminar || 删除
+Edit || Edytuj || Modifier || Bearbeiten || Editar || 编辑
+Close || Zamknij || Fermer || Schließen || Cerrar || 关闭
+Copy || Kopiuj || Copier || Kopieren || Copiar || 复制
+Refresh || Odśwież || Actualiser || Aktualisieren || Actualizar || 刷新
+Apply || Zastosuj || Appliquer || Anwenden || Aplicar || 应用
+Remove || Usuń || Retirer || Entfernen || Quitar || 删除
+Revoke || Unieważnij || Révoquer || Widerrufen || Revocar || 撤销
+Share || Udostępnij || Partager || Teilen || Compartir || 共享
+Back || Wstecz || Retour || Zurück || Atrás || 返回
+Previous || Poprzednia || Précédent || Zurück || Anterior || 上一页
+Next || Następna || Suivant || Weiter || Siguiente || 下一页
+Import || Importuj || Importer || Importieren || Importar || 导入
+Import… || Importuj… || Importer… || Importieren… || Importar… || 导入...
+Export CSV || Eksportuj CSV || Exporter en CSV || CSV exportieren || Exportar CSV || 导出 CSV
+Export JSON || Eksportuj JSON || Exporter en JSON || JSON exportieren || Exportar JSON || 导出 JSON
+Name || Nazwa || Nom || Name || Nombre || Name
+Description || Opis || Description || Beschreibung || Descripción || Description
+Description (optional) || Opis (opcjonalnie) || Description (facultative) || Beschreibung (optional) || Descripción (opcional) || Description（可选）
+Email || E-mail || E-mail || E-Mail || Correo electrónico || Email
+Email (optional) || E-mail (opcjonalnie) || E-mail (facultatif) || E-Mail (optional) || Correo electrónico (opcional) || 电子邮件（可选）
+Username || Nazwa użytkownika || Nom d'utilisateur || Benutzername || Nombre de usuario || 用户名
+Password || Hasło || Mot de passe || Passwort || Contraseña || 密码
+Status || Stan || Statut || Status || Estado || 状态
+Online || Online || En ligne || Online || En línea || 在线
+Offline || Offline || Hors ligne || Offline || Sin conexión || 离线
+Active || Aktywne || Actif || Aktiv || Activo || 活动
+Disabled || Wyłączone || Désactivé || Deaktiviert || Desactivado || 禁用
+On || Włączone || Activé || Ein || Activado || 打开
+Off || Wyłączone || Désactivé || Aus || Desactivado || 关闭
+Yes || Tak || Oui || Ja || Sí || 是
+No || Nie || Non || Nein || No || 否
+None || Brak || Aucun || Keine || Ninguno || 无
+Never || Nigdy || Jamais || Nie || Nunca || 从不
+Unknown || Nieznane || Inconnu || Unbekannt || Desconocido || 未知
+Someone || Ktoś || Quelqu'un || Jemand || Alguien || 有人
+Note || Notatka || Note || Notiz || Nota || 注释
+Note (optional) || Notatka (opcjonalnie) || Note (facultative) || Notiz (optional) || Nota (opcional) || 注释（可选）
+Details || Szczegóły || Détails || Details || Detalles || 详细信息
+Time || Czas || Heure || Zeit || Hora || 时间
+Type || Typ || Type || Typ || Tipo || 类型
+Version || Wersja || Version || Version || Versión || 版本
+Created || Utworzono || Créé || Erstellt || Creado || 已创建
+Expires || Wygasa || Expire || Läuft ab || Caduca || 过期
+Label || Etykieta || Libellé || Bezeichnung || Etiqueta || 标签
+Owner || Właściciel || Propriétaire || Besitzer || Propietario || 所有者
+Group || Grupa || Groupe || Gruppe || Grupo || 组
+Tag || Tag || Étiquette || Tag || Etiqueta || 标签
+Strategy || Strategia || Stratégie || Strategie || Estrategia || 策略
+Default || Domyślna || Par défaut || Standard || Predeterminada || 默认
+Archive || Archiwizuj || Archiver || Archivieren || Archivar || 存档
+Archived || Zarchiwizowane || Archivé || Archiviert || Archivado || 已存档
+Outdated || Nieaktualny || Obsolète || Veraltet || Desactualizado || 已过时
+Review || Do sprawdzenia || À examiner || Prüfen || Revisar || 审阅
+Saved. || Zapisano. || Enregistré. || Gespeichert. || Guardado. || 已保存。
+Copied. || Skopiowano. || Copié. || Kopiert. || Copiado. || 已复制。
+Request failed ({1}) || Żądanie nie powiodło się ({1}) || La requête a échoué ({1}) || Anfrage fehlgeschlagen ({1}) || La solicitud falló ({1}) || 请求失败 ({1})
+Administrator access is required to view this page. || Ta strona wymaga uprawnień administratora. || Cette page nécessite les droits d'administrateur. || Für diese Seite sind Administratorrechte erforderlich. || Esta página requiere permisos de administrador. || 需要管理员访问权限才能查看此页面。
+Administrator || Administrator || Administrateur || Administrator || Administrador || 管理员
+Read only || Tylko odczyt || Lecture seule || Nur Lesen || Solo lectura || 只读
+Read / write || Odczyt i zapis || Lecture / écriture || Lesen / Schreiben || Lectura / escritura || 读/写
+Full control || Pełna kontrola || Contrôle total || Vollzugriff || Control total || 完全控制
+Unknown access || Nieznany dostęp || Accès inconnu || Unbekannter Zugriff || Acceso desconocido || 未知访问
+Access || Dostęp || Accès || Zugriff || Acceso || 访问
+View || Podgląd || Consulter || Ansehen || Ver || 查看
+Control || Sterowanie || Contrôler || Steuern || Controlar || Control
 
 # ---- sign in, register, first run, password reset
-Sign in || Zaloguj się || Se connecter || Anmelden || Iniciar sesión
-Sign in - RustDesk API Server || Logowanie - RustDesk API Server || Connexion - RustDesk API Server || Anmelden - RustDesk API Server || Iniciar sesión - RustDesk API Server
-Username or email || Nazwa użytkownika lub e-mail || Nom d'utilisateur ou e-mail || Benutzername oder E-Mail || Nombre de usuario o correo
-Sign in with || Zaloguj się przez || Se connecter avec || Anmelden mit || Iniciar sesión con
-Create an account || Utwórz konto || Créer un compte || Konto erstellen || Crear una cuenta
-Create account || Utwórz konto || Créer le compte || Konto erstellen || Crear cuenta
-Back to sign in || Wróć do logowania || Retour à la connexion || Zurück zur Anmeldung || Volver a iniciar sesión
-Forgot your password? Ask an administrator for a reset link. || Nie pamiętasz hasła? Poproś administratora o link do jego zresetowania. || Mot de passe oublié ? Demandez un lien de réinitialisation à un administrateur. || Passwort vergessen? Bitten Sie einen Administrator um einen Link zum Zurücksetzen. || ¿Olvidó su contraseña? Pida un enlace de restablecimiento a un administrador.
-Enter the 6-digit code from your authenticator app, or one of your recovery codes. || Wpisz 6-cyfrowy kod z aplikacji uwierzytelniającej albo jeden z kodów odzyskiwania. || Saisissez le code à 6 chiffres de votre application d'authentification, ou un de vos codes de récupération. || Geben Sie den 6-stelligen Code aus Ihrer Authenticator-App oder einen Ihrer Wiederherstellungscodes ein. || Introduzca el código de 6 dígitos de su aplicación de autenticación o uno de sus códigos de recuperación.
-Verification code || Kod weryfikacyjny || Code de vérification || Bestätigungscode || Código de verificación
-Verify || Zweryfikuj || Vérifier || Bestätigen || Verificar
-Your password was changed. Sign in with the new one. || Hasło zostało zmienione. Zaloguj się nowym hasłem. || Votre mot de passe a été modifié. Connectez-vous avec le nouveau. || Ihr Passwort wurde geändert. Melden Sie sich mit dem neuen an. || Su contraseña se cambió. Inicie sesión con la nueva.
-Single sign-on is not available right now. Sign in with your password, or try again. || Logowanie jednokrotne jest teraz niedostępne. Zaloguj się hasłem albo spróbuj ponownie. || L'authentification unique n'est pas disponible pour le moment. Connectez-vous avec votre mot de passe ou réessayez. || Single Sign-on ist derzeit nicht verfügbar. Melden Sie sich mit Ihrem Passwort an oder versuchen Sie es erneut. || El inicio de sesión único no está disponible ahora. Inicie sesión con su contraseña o inténtelo de nuevo.
-Sign in failed. || Logowanie nie powiodło się. || Échec de la connexion. || Anmeldung fehlgeschlagen. || No se pudo iniciar sesión.
-Verification failed. || Weryfikacja nie powiodła się. || La vérification a échoué. || Bestätigung fehlgeschlagen. || La verificación falló.
-Create account - RustDesk API Server || Tworzenie konta - RustDesk API Server || Créer un compte - RustDesk API Server || Konto erstellen - RustDesk API Server || Crear cuenta - RustDesk API Server
-Create an account - RustDesk API Server || Tworzenie konta - RustDesk API Server || Créer un compte - RustDesk API Server || Konto erstellen - RustDesk API Server || Crear una cuenta - RustDesk API Server
-At least 8 characters. || Co najmniej 8 znaków. || Au moins 8 caractères. || Mindestens 8 Zeichen. || Al menos 8 caracteres.
-An administrator has to approve a new account before it can sign in. || Administrator musi zatwierdzić nowe konto, zanim będzie można się na nie zalogować. || Un administrateur doit approuver un nouveau compte avant qu'il puisse se connecter. || Ein Administrator muss ein neues Konto freigeben, bevor es sich anmelden kann. || Un administrador debe aprobar la cuenta nueva antes de que pueda iniciar sesión.
-You can sign in as soon as the account is created. || Zalogujesz się od razu po utworzeniu konta. || Vous pouvez vous connecter dès que le compte est créé. || Sie können sich anmelden, sobald das Konto erstellt ist. || Podrá iniciar sesión en cuanto se cree la cuenta.
-Your account was created. It can sign in once an administrator has approved it. || Konto zostało utworzone. Zalogujesz się, gdy administrator je zatwierdzi. || Votre compte a été créé. Vous pourrez vous connecter une fois qu'un administrateur l'aura approuvé. || Ihr Konto wurde erstellt. Sie können sich anmelden, sobald ein Administrator es freigegeben hat. || Su cuenta se creó. Podrá iniciar sesión cuando un administrador la apruebe.
-Your account was created. You can sign in now. || Konto zostało utworzone. Możesz się teraz zalogować. || Votre compte a été créé. Vous pouvez vous connecter maintenant. || Ihr Konto wurde erstellt. Sie können sich jetzt anmelden. || Su cuenta se creó. Ya puede iniciar sesión.
-Registration failed. || Rejestracja nie powiodła się. || L'inscription a échoué. || Registrierung fehlgeschlagen. || El registro falló.
-First-run setup - RustDesk API Server || Pierwsze uruchomienie - RustDesk API Server || Première configuration - RustDesk API Server || Ersteinrichtung - RustDesk API Server || Configuración inicial - RustDesk API Server
-Welcome || Witamy || Bienvenue || Willkommen || Bienvenido
-Create the first administrator account to get started. || Aby zacząć, utwórz konto pierwszego administratora. || Créez le premier compte administrateur pour commencer. || Erstellen Sie das erste Administratorkonto, um zu beginnen. || Cree la primera cuenta de administrador para empezar.
-Create administrator || Utwórz administratora || Créer l'administrateur || Administrator erstellen || Crear administrador
-Setup failed. || Konfiguracja nie powiodła się. || La configuration a échoué. || Einrichtung fehlgeschlagen. || La configuración falló.
-Choose a new password - RustDesk API Server || Ustaw nowe hasło - RustDesk API Server || Choisir un nouveau mot de passe - RustDesk API Server || Neues Passwort wählen - RustDesk API Server || Elegir una contraseña nueva - RustDesk API Server
-Choose a new password || Ustaw nowe hasło || Choisir un nouveau mot de passe || Neues Passwort wählen || Elegir una contraseña nueva
-Using the link an administrator gave you. It works once. || Używasz linku otrzymanego od administratora. Działa tylko raz. || Vous utilisez le lien fourni par un administrateur. Il ne fonctionne qu'une fois. || Sie verwenden den Link eines Administrators. Er funktioniert nur einmal. || Está usando el enlace que le dio un administrador. Funciona una sola vez.
-New password || Nowe hasło || Nouveau mot de passe || Neues Passwort || Contraseña nueva
-At least 8 characters. You will be signed out everywhere. || Co najmniej 8 znaków. Zostaniesz wylogowany wszędzie. || Au moins 8 caractères. Vous serez déconnecté partout. || Mindestens 8 Zeichen. Sie werden überall abgemeldet. || Al menos 8 caracteres. Se cerrará su sesión en todas partes.
-Repeat it || Powtórz je || Répétez-le || Wiederholen || Repítala
-Set password || Ustaw hasło || Définir le mot de passe || Passwort festlegen || Establecer contraseña
-The two passwords are not the same. || Hasła nie są takie same. || Les deux mots de passe ne sont pas identiques. || Die beiden Passwörter stimmen nicht überein. || Las dos contraseñas no coinciden.
-This page needs the full link the administrator gave you. || Ta strona wymaga pełnego linku otrzymanego od administratora. || Cette page nécessite le lien complet fourni par l'administrateur. || Diese Seite benötigt den vollständigen Link des Administrators. || Esta página necesita el enlace completo que le dio el administrador.
-Could not set the password. || Nie udało się ustawić hasła. || Impossible de définir le mot de passe. || Das Passwort konnte nicht festgelegt werden. || No se pudo establecer la contraseña.
-RustDesk API Server || RustDesk API Server || RustDesk API Server || RustDesk API Server || RustDesk API Server
+Sign in || Zaloguj się || Se connecter || Anmelden || Iniciar sesión || 登录
+Sign in - RustDesk API Server || Logowanie - RustDesk API Server || Connexion - RustDesk API Server || Anmelden - RustDesk API Server || Iniciar sesión - RustDesk API Server || 登录 - RustDesk API Server
+Username or email || Nazwa użytkownika lub e-mail || Nom d'utilisateur ou e-mail || Benutzername oder E-Mail || Nombre de usuario o correo || 用户名或电子邮件
+Sign in with || Zaloguj się przez || Se connecter avec || Anmelden mit || Iniciar sesión con || 登录
+Create an account || Utwórz konto || Créer un compte || Konto erstellen || Crear una cuenta || 创建帐户
+Create account || Utwórz konto || Créer le compte || Konto erstellen || Crear cuenta || 创建帐户
+Back to sign in || Wróć do logowania || Retour à la connexion || Zurück zur Anmeldung || Volver a iniciar sesión || 返回登录
+Forgot your password? Ask an administrator for a reset link. || Nie pamiętasz hasła? Poproś administratora o link do jego zresetowania. || Mot de passe oublié ? Demandez un lien de réinitialisation à un administrateur. || Passwort vergessen? Bitten Sie einen Administrator um einen Link zum Zurücksetzen. || ¿Olvidó su contraseña? Pida un enlace de restablecimiento a un administrador. || 忘记密码？向管理员请求重置链接。
+Enter the 6-digit code from your authenticator app, or one of your recovery codes. || Wpisz 6-cyfrowy kod z aplikacji uwierzytelniającej albo jeden z kodów odzyskiwania. || Saisissez le code à 6 chiffres de votre application d'authentification, ou un de vos codes de récupération. || Geben Sie den 6-stelligen Code aus Ihrer Authenticator-App oder einen Ihrer Wiederherstellungscodes ein. || Introduzca el código de 6 dígitos de su aplicación de autenticación o uno de sus códigos de recuperación. || 输入身份验证器应用中的 6 位数代码或恢复代码之一。
+Verification code || Kod weryfikacyjny || Code de vérification || Bestätigungscode || Código de verificación || 验证码
+Verify || Zweryfikuj || Vérifier || Bestätigen || Verificar || 验证
+Your password was changed. Sign in with the new one. || Hasło zostało zmienione. Zaloguj się nowym hasłem. || Votre mot de passe a été modifié. Connectez-vous avec le nouveau. || Ihr Passwort wurde geändert. Melden Sie sich mit dem neuen an. || Su contraseña se cambió. Inicie sesión con la nueva. || 您的密码已更改。使用新登录。
+Single sign-on is not available right now. Sign in with your password, or try again. || Logowanie jednokrotne jest teraz niedostępne. Zaloguj się hasłem albo spróbuj ponownie. || L'authentification unique n'est pas disponible pour le moment. Connectez-vous avec votre mot de passe ou réessayez. || Single Sign-on ist derzeit nicht verfügbar. Melden Sie sich mit Ihrem Passwort an oder versuchen Sie es erneut. || El inicio de sesión único no está disponible ahora. Inicie sesión con su contraseña o inténtelo de nuevo. || 单点登录目前不可用。使用您的密码登录，或重试。
+Sign in failed. || Logowanie nie powiodło się. || Échec de la connexion. || Anmeldung fehlgeschlagen. || No se pudo iniciar sesión. || 登录失败。
+Verification failed. || Weryfikacja nie powiodła się. || La vérification a échoué. || Bestätigung fehlgeschlagen. || La verificación falló. || 验证失败。
+Create account - RustDesk API Server || Tworzenie konta - RustDesk API Server || Créer un compte - RustDesk API Server || Konto erstellen - RustDesk API Server || Crear cuenta - RustDesk API Server || 创建帐户 - RustDesk API Server
+Create an account - RustDesk API Server || Tworzenie konta - RustDesk API Server || Créer un compte - RustDesk API Server || Konto erstellen - RustDesk API Server || Crear una cuenta - RustDesk API Server || 创建帐户 - RustDesk API Server
+At least 8 characters. || Co najmniej 8 znaków. || Au moins 8 caractères. || Mindestens 8 Zeichen. || Al menos 8 caracteres. || 至少 8 个字符。
+An administrator has to approve a new account before it can sign in. || Administrator musi zatwierdzić nowe konto, zanim będzie można się na nie zalogować. || Un administrateur doit approuver un nouveau compte avant qu'il puisse se connecter. || Ein Administrator muss ein neues Konto freigeben, bevor es sich anmelden kann. || Un administrador debe aprobar la cuenta nueva antes de que pueda iniciar sesión. || 管理员必须批准新帐户才能登录。
+You can sign in as soon as the account is created. || Zalogujesz się od razu po utworzeniu konta. || Vous pouvez vous connecter dès que le compte est créé. || Sie können sich anmelden, sobald das Konto erstellt ist. || Podrá iniciar sesión en cuanto se cree la cuenta. || 帐户创建后您就可以登录。
+Your account was created. It can sign in once an administrator has approved it. || Konto zostało utworzone. Zalogujesz się, gdy administrator je zatwierdzi. || Votre compte a été créé. Vous pourrez vous connecter une fois qu'un administrateur l'aura approuvé. || Ihr Konto wurde erstellt. Sie können sich anmelden, sobald ein Administrator es freigegeben hat. || Su cuenta se creó. Podrá iniciar sesión cuando un administrador la apruebe. || 您的帐户已创建。一旦管理员批准，它就可以登录。
+Your account was created. You can sign in now. || Konto zostało utworzone. Możesz się teraz zalogować. || Votre compte a été créé. Vous pouvez vous connecter maintenant. || Ihr Konto wurde erstellt. Sie können sich jetzt anmelden. || Su cuenta se creó. Ya puede iniciar sesión. || 您的帐户已创建。您可以立即登录。
+Registration failed. || Rejestracja nie powiodła się. || L'inscription a échoué. || Registrierung fehlgeschlagen. || El registro falló. || 注册失败。
+First-run setup - RustDesk API Server || Pierwsze uruchomienie - RustDesk API Server || Première configuration - RustDesk API Server || Ersteinrichtung - RustDesk API Server || Configuración inicial - RustDesk API Server || 首次运行设置 - RustDesk API Server
+Welcome || Witamy || Bienvenue || Willkommen || Bienvenido || 欢迎
+Create the first administrator account to get started. || Aby zacząć, utwórz konto pierwszego administratora. || Créez le premier compte administrateur pour commencer. || Erstellen Sie das erste Administratorkonto, um zu beginnen. || Cree la primera cuenta de administrador para empezar. || 创建第一个管理员帐户以开始使用。
+Create administrator || Utwórz administratora || Créer l'administrateur || Administrator erstellen || Crear administrador || 创建管理员
+Setup failed. || Konfiguracja nie powiodła się. || La configuration a échoué. || Einrichtung fehlgeschlagen. || La configuración falló. || 设置失败。
+Choose a new password - RustDesk API Server || Ustaw nowe hasło - RustDesk API Server || Choisir un nouveau mot de passe - RustDesk API Server || Neues Passwort wählen - RustDesk API Server || Elegir una contraseña nueva - RustDesk API Server || 选择新密码 - RustDesk API Server
+Choose a new password || Ustaw nowe hasło || Choisir un nouveau mot de passe || Neues Passwort wählen || Elegir una contraseña nueva || 选择新密码
+Using the link an administrator gave you. It works once. || Używasz linku otrzymanego od administratora. Działa tylko raz. || Vous utilisez le lien fourni par un administrateur. Il ne fonctionne qu'une fois. || Sie verwenden den Link eines Administrators. Er funktioniert nur einmal. || Está usando el enlace que le dio un administrador. Funciona una sola vez. || 使用管理员提供给您的链接。一次有效。
+New password || Nowe hasło || Nouveau mot de passe || Neues Passwort || Contraseña nueva || 新密码
+At least 8 characters. You will be signed out everywhere. || Co najmniej 8 znaków. Zostaniesz wylogowany wszędzie. || Au moins 8 caractères. Vous serez déconnecté partout. || Mindestens 8 Zeichen. Sie werden überall abgemeldet. || Al menos 8 caracteres. Se cerrará su sesión en todas partes. || 至少8个字符。您将在任何地方都被注销。
+Repeat it || Powtórz je || Répétez-le || Wiederholen || Repítala || 重复它
+Set password || Ustaw hasło || Définir le mot de passe || Passwort festlegen || Establecer contraseña || 设置密码
+The two passwords are not the same. || Hasła nie są takie same. || Les deux mots de passe ne sont pas identiques. || Die beiden Passwörter stimmen nicht überein. || Las dos contraseñas no coinciden. || 这两个密码不相同。
+This page needs the full link the administrator gave you. || Ta strona wymaga pełnego linku otrzymanego od administratora. || Cette page nécessite le lien complet fourni par l'administrateur. || Diese Seite benötigt den vollständigen Link des Administrators. || Esta página necesita el enlace completo que le dio el administrador. || 此页面需要管理员给您的完整链接。
+Could not set the password. || Nie udało się ustawić hasła. || Impossible de définir le mot de passe. || Das Passwort konnte nicht festgelegt werden. || No se pudo establecer la contraseña. || 无法设置密码。
+RustDesk API Server || RustDesk API Server || RustDesk API Server || RustDesk API Server || RustDesk API Server || RustDesk API Server
