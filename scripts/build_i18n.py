@@ -3,7 +3,7 @@
     python scripts/build_i18n.py           # write src/rustdesk_api/web/static/i18n/<lang>.js
     python scripts/build_i18n.py --check   # only check that they are up to date (exit 1 if not)
 
-Each frontend/i18n/*.txt line is `English || Polish || French || German || Spanish`. Blank lines
+Each frontend/i18n/*.txt line is `English || Polish || French || German || Spanish || Chinese`. Blank lines
 and lines starting with `#` are ignored. `{1}`, `{2}`... are values filled in at run time; a
 translation may only use ones the English has (it may leave one out). A key starting with `@`
 names an element carrying data-i18n-html (the English stays in the template; the translations are
@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "frontend" / "i18n"
 OUTPUT = ROOT / "src" / "rustdesk_api" / "web" / "static" / "i18n"
-LANGUAGES = ("pl", "fr", "de", "es")
+LANGUAGES = ("pl", "fr", "de", "es", "zh")
 SEPARATOR = " || "
 _PLACEHOLDER = re.compile(r"\{(\d+)\}")
 

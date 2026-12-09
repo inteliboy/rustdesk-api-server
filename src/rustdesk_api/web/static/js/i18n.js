@@ -1,4 +1,4 @@
-// Translation of the WebUI (Polish, French, German, Spanish; English is the source).
+// Translation of the WebUI (Polish, French, German, Spanish, Simplified Chinese; English is the source).
 //
 // The pages are written in English. For another language the server includes
 // /static/i18n/<lang>.js (window.RD_I18N: English text -> translation) before this
@@ -190,7 +190,7 @@
 (function () {
   "use strict";
   if (typeof document === "undefined" || typeof document.getElementById !== "function") return;
-  const LANGUAGES = { en: "English", pl: "Polski", fr: "Français", de: "Deutsch", es: "Español" };
+  const LANGUAGES = { en: "English", pl: "Polski", fr: "Français", de: "Deutsch", es: "Español", zh: "简体中文" };
   // Used by the Appearance menu (app.js) and by the corner picker below.
   window.rdLanguages = LANGUAGES;
   window.rdSetLanguage = (code) => {

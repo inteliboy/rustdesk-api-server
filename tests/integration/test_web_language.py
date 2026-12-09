@@ -25,7 +25,8 @@ def test_english_is_the_default_and_needs_no_catalog(client):
         ("fr-CA,fr;q=0.9,en;q=0.8", "fr"),
         ("de-DE,de;q=0.9", "de"),
         ("es-419", "es"),
-        ("ja,zh;q=0.9", "en"),  # nothing we have: English
+        ("zh-CN,zh;q=0.9,en;q=0.8", "zh"),
+        ("ja,en;q=0.8", "en"),  # nothing earlier in the list is available
         ("ja,pl;q=0.5", "pl"),  # the first one we have, in the browser's order
         ("", "en"),
     ],
@@ -51,7 +52,7 @@ def test_a_cookie_that_names_no_language_is_ignored(client, junk):
     assert _lang(page) == "en"
 
 
-@pytest.mark.parametrize("lang", ["pl", "fr", "de", "es"])
+@pytest.mark.parametrize("lang", ["pl", "fr", "de", "es", "zh"])
 def test_every_language_file_is_served_as_script_and_translates_the_navigation(client, lang):
     response = client.get(f"/static/i18n/{lang}.js")
     assert response.status_code == 200
